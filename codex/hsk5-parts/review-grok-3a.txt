@@ -1,0 +1,12 @@
+Tôi sẽ đọc file JSON giáo trình và soát từng bài: nghĩa tiếng Việt, pinyin/thanh điệu, âm Hán Việt, câu ví dụ, hội thoại và giải thích ngữ pháp.
+
+2 | Nguy hiểm thật! | Hú vía! | 好险 là thốt lên vì vừa thoát nạn, khác 真危险
+2 | 用我随身带的数码硬盘吧 | 用我随身带的移动硬盘吧 | 数码 không đi với 硬盘; ổ cứng mang theo là 移动硬盘
+4 | Món chính của người phương Bắc phần lớn làm từ lúa mì. | Lương thực chính của người phương Bắc phần lớn làm từ lúa mì. | 主食 là lương thực chính, món chính là 主菜
+4 | 吃饭前散散步有助于增加胃口。 | 吃饭前散散步有助于开胃。 | 增加 không kết hợp với 胃口; nói 开胃 hoặc 增进食欲
+5 | Sắp tám giờ rồi, mau đưa con đi nhà trẻ. | Sắp tám giờ rồi, mau đưa con đi mẫu giáo. | 幼儿园 là mẫu giáo; nhà trẻ là 托儿所
+5 | chắc chắn rất vui | chắc chắn đặc biệt náo nhiệt | 格外热闹 là đặc biệt náo nhiệt, không phải rất vui
+6 | Vậy hai trăm năm | Vậy hai trăm rưỡi | 两百五 là 250, không phải 205
+6 | 这条项链看起来不错，其实是真银的吗？ | 这条项链看起来不错，是真银的吗？ | 其实 phải trái với vẻ ngoài; “trông ổn” không đối lập với bạc thật
+8 | Thành phố này lịch sử lâu đời | Thành phố này có lịch sử lâu đời | câu tiếng Việt thiếu động từ
+9 | trứ hỏa | trước hỏa | 着 (zháo) đọc là trước; trứ là âm zhù của 著

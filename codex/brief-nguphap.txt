@@ -1,0 +1,26 @@
+VIỆC: Sửa ngữ pháp bị dạy lặp trên lộ trình HSK của app "NiHao Việt". Các file data/hsk2.js … data/hsk6.js do bạn soạn ở nhiều phiên riêng, nên cấp sau dạy lại điểm ngữ pháp cấp trước đã dạy.
+
+Với MỖI dòng dưới đây: trong bài được nêu, THAY điểm ngữ pháp được nêu bằng 1 điểm ngữ pháp MỚI đúng cấp của bài đó, hợp chủ đề bài, và chưa có trong bất kỳ file data/*.js nào (kiểm bằng node). Giữ định dạng { point, explain, examples: [2 ví dụ {zh, py, vi}] }, explain tiếng Việt dễ hiểu, có lỗi người Việt hay mắc nếu có.
+1. hsk2-03: thay "想 + động từ" (đã dạy ở HSK1)
+2. hsk2-02: thay "坐 + phương tiện + 去 + nơi" (đã dạy ở HSK1)
+3. hsk3-01: thay "从 A 到 B" (đã dạy ở hsk2-02)
+4. hsk3-09: thay "Động từ + 着" (đã dạy ở hsk2-06)
+5. hsk3-06: thay "Động từ + 完" (đã dạy ở hsk2-07)
+6. hsk3-10: thay "虽然……但是……" (đã dạy ở hsk2-10)
+7. hsk4-02: thay "只有……才……" (đã dạy ở hsk3-06)
+8. hsk4-04: thay "除了……以外，还……" (đã dạy ở hsk3-02)
+9. hsk5-07: thay "只有……，才……" (đã dạy ở hsk3-06)
+10. hsk5-02: thay "不仅……，而且……" (đã dạy ở hsk4-01)
+11. hsk5-01: thay CẢ HAI "由于……，因此……" và "无论……，都……" (đã dạy ở hsk4-03, hsk4-04)
+12. hsk5-03: thay "即使……，也……" (đã dạy ở hsk4-07)
+13. hsk5-08: thay "既然……，就……" (đã dạy ở hsk4-08)
+14. hsk5-10: thay "不是……，而是……" (đã dạy ở hsk4-09)
+15. hsk6-03: thay "除非……，否则……" (đã dạy ở hsk5-04)
+16. hsk6-04: thay "并非……，而是……" (đã dạy ở hsk5-05)
+17. hsk6-01: thay "尚未 + động từ" (đã dạy ở hsk5-06)
+
+Gợi ý mẫu còn trống (tự kiểm lại chưa có): HSK2: 是……的 (nhấn mạnh), 动词重叠 (看看/试试), 还是 hỏi lựa chọn; HSK3: 越来越, 又……又……, 一边……一边……, 结果补语 好/到 đã có thì tránh; HSK4: 甚至, 并且, 于是, 否则, 恐怕; HSK5: 难道, 毕竟, 宁愿, 果然, 何必; HSK6: 不至于, 未必, 以至于, 一旦……便, 乃至.
+Nếu hội thoại của bài có câu dùng đúng mẫu cũ thì có thể giữ (ôn lại là bình thường), nhưng nên sửa 1 câu thoại để có dùng mẫu mới.
+CHỈ sửa các file data/hsk2.js đến data/hsk6.js. Không đổi từ vựng.
+TỰ KIỂM: node -e "global.window={};const fs=require('fs');for(const f of fs.readdirSync('data'))require('./data/'+f);const m={};const n=p=>p.replace(/[\s…\.，,、（）()+\/]|A|B/g,'');for(const l of window.ZH.levels.filter(l=>/^hsk/.test(l.id)))for(const s of l.lessons)for(const g of s.grammar){const k=n(g.point);(m[k]=m[k]||[]).push(s.id)}for(const k in m)if(m[k].length>1)console.log('VAN TRUNG',k,m[k])"  (nếu không có node thì dùng bun).
+XONG THÌ: in bảng "bài | mẫu cũ → mẫu mới".

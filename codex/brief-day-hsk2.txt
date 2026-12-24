@@ -1,0 +1,16 @@
+VIỆC: Làm dày file data/hsk2.js (bạn đã soạn trước đó) cho app "NiHao Việt". CHỈ sửa file data/hsk2.js.
+
+HIỆN TRẠNG: mỗi bài chỉ có 8 từ, 2 điểm ngữ pháp, 4 câu hội thoại. Quá mỏng.
+
+YÊU CẦU MỚI CHO TỪNG BÀI:
+- vocab: lên 12 từ. Giữ nguyên 8 từ cũ (có thể sửa ví dụ cho tự nhiên hơn), thêm 4 từ mới đúng cấp HSK 2, đúng chủ đề bài. Mỗi từ có câu ví dụ ex.
+- grammar: lên 3 điểm ngữ pháp (thêm 1 điểm đúng cấp HSK 2), mỗi điểm 2 ví dụ, explain bằng tiếng Việt dễ hiểu, có nêu lỗi người Việt hay mắc nếu có.
+- dialogue: viết lại thành 8 câu, có tên nhân vật (người Việt và người Trung Quốc), dùng được nhiều từ mới của bài và điểm ngữ pháp của bài.
+- write: 5–6 chữ đơn có trong vocab của bài.
+
+QUY TẮC: chữ giản thể; pinyin có dấu thanh, các âm tiết trong một từ viết liền (dùng dấu nháy khi cần, vd nǚ'ér); hv = âm Hán Việt đúng; vi tự nhiên, ngắn; video: null. Giữ nguyên id, order, title, color của khóa và id các bài.
+KHÔNG được thêm từ đã có ở bất kỳ file data/*.js nào khác (HSK1, giao tiếp, thực tế, các HSK khác, nâng cao).
+
+TỰ KIỂM: node -e "global.window={};const fs=require('fs');for(const f of fs.readdirSync('data'))require('./data/'+f);const seen={};for(const l of window.ZH.levels)for(const s of l.lessons)for(const v of s.vocab||[]){if(seen[v.hz])console.log('TRUNG',v.hz,seen[v.hz],s.id);seen[v.hz]=s.id}const L=window.ZH.levels.find(l=>l.id=='hsk2');for(const s of L.lessons)console.log(s.id,s.vocab.length,s.grammar.length,s.dialogue.length)"
+Rà lại pinyin và Hán Việt từng từ mới một lượt.
+XONG THÌ: in bảng số từ / ngữ pháp / thoại mỗi bài và 3 chỗ còn chưa chắc.

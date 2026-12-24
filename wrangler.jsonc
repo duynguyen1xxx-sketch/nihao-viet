@@ -1,0 +1,6 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "nihao-viet",
+  "compatibility_date": "2026-12-10",
+  "assets": { "directory": "./www", "not_found_handling": "single-page-application" }
+}

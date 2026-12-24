@@ -1,0 +1,21 @@
+VIỆC: Bù từ cho lộ trình HSK của app "NiHao Việt" (học tiếng Trung cho người Việt) để đủ danh sách từ chính thức HSK 2.0 (hệ 6 cấp). Đợt này: HSK 1 và HSK 2. CHỈ sửa data/hsk1.js, data/hsk2.js và tạo file trong codex/hsk-list/.
+
+HIỆN TRẠNG: hsk1.js có 10 bài / 119 từ (chuẩn 150), hsk2.js có 10 bài / 120 từ (chuẩn thêm 150). Khuôn dữ liệu xem các bài đang có trong chính file đó và KE-HOACH.md mục "Khuôn dữ liệu bài học".
+
+BƯỚC 1 – DANH SÁCH CHUẨN:
+- Ghi danh sách từ chính thức HSK 2.0 cấp 1 (150 từ) vào codex/hsk-list/hsk1.txt và cấp 2 (150 từ mới) vào codex/hsk-list/hsk2.txt, mỗi dòng một từ (chữ giản thể). Theo đúng bảng từ Hanban 2012, không tự thêm.
+- Tính từ còn thiếu = từ trong danh sách cấp đó nhưng CHƯA có ở vocab của bất kỳ file data/hsk*.js nào. (Từ có ở khóa khác như chude/giaotiep/thucte vẫn tính là thiếu, vì người học đi theo lộ trình HSK cần gặp nó trong HSK; khi thêm thì viết câu ví dụ mới, không chép.)
+- Ghi danh sách thiếu ra codex/hsk-list/thieu-hsk1.txt, thieu-hsk2.txt.
+
+BƯỚC 2 – SOẠN BÀI MỚI:
+- Thêm các bài mới vào CUỐI mảng lessons của từng cấp, id nối tiếp (hsk1-11, hsk1-12…; hsk2-11…). Mỗi bài 10–12 từ thiếu, gom theo một chủ đề tình huống tự nhiên (đặt tên bài tiếng Việt + titleZh). Phủ HẾT từ thiếu.
+- Mỗi bài: goal; vocab (hz, py, vi, hv, ex {zh, py, vi}); grammar 2 điểm đúng cấp, CHƯA được dạy ở bất kỳ bài HSK nào khác (kiểm trường point trong tất cả data/hsk*.js), explain tiếng Việt dễ hiểu, mỗi điểm 2 ví dụ, nêu lỗi người Việt hay mắc nếu có; dialogue 8 câu, nhân vật có tên (người Việt và người Trung), dùng nhiều từ mới; write 5–6 chữ đơn có trong vocab của bài; video: null.
+- Câu ví dụ và hội thoại chỉ dùng từ trong phạm vi cấp đó và các cấp dưới là chính (HSK1 rất đơn giản).
+- Sửa "desc" của khóa cho đúng số từ mới.
+
+QUY TẮC: chữ giản thể; pinyin có dấu thanh, âm tiết trong một từ viết liền (dấu nháy khi cần, vd nǚ'ér); ghi biến điệu 一/不 theo cách dạy phổ thông (yí ge, bú shì); hv = âm Hán Việt đúng; vi tự nhiên, ngắn. Không đổi các bài cũ.
+
+TỰ KIỂM (bắt buộc chạy, sửa tới khi sạch):
+node -e "global.window={};const fs=require('fs');for(const f of fs.readdirSync('data'))require('./data/'+f);const seen={},pt={};for(const l of window.ZH.levels.filter(l=>/^hsk/.test(l.id)))for(const s of l.lessons){for(const v of s.vocab){if(seen[v.hz])console.log('TRUNG TU',v.hz,seen[v.hz],s.id);seen[v.hz]=s.id;if(!v.ex||!v.ex.zh.includes(v.hz[0]))console.log('VD',v.hz)}for(const g of s.grammar||[]){if(pt[g.point])console.log('TRUNG NP',g.point,pt[g.point],s.id);pt[g.point]=s.id}for(const c of s.write)if(!s.vocab.some(v=>v.hz.includes(c)))console.log('WRITE',c,s.id)}for(const id of ['hsk1','hsk2']){const L=window.ZH.levels.find(l=>l.id==id);console.log(id,L.lessons.length,'bai',L.lessons.reduce((a,s)=>a+s.vocab.length,0),'tu')}"
+Rà lại pinyin và Hán Việt từng từ mới một lượt.
+XONG THÌ: in số từ thiếu đã bù mỗi cấp, danh sách bài mới, và những chỗ còn chưa chắc.

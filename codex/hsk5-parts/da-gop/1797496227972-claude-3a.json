@@ -1,0 +1,2225 @@
+[
+ {
+  "title": "Tuần đầu đi thực tập",
+  "titleZh": "实习的第一周",
+  "goal": "Kể về công việc thực tập, xin ý kiến người hướng dẫn và học hỏi nghiệp vụ.",
+  "vocab": [
+   {
+    "hz": "实习",
+    "py": "shíxí",
+    "vi": "thực tập",
+    "hv": "thực tập",
+    "ex": {
+     "zh": "我在一家银行实习了三个月。",
+     "py": "Wǒ zài yì jiā yínháng shíxí le sān ge yuè.",
+     "vi": "Tôi thực tập ở một ngân hàng ba tháng."
+    }
+   },
+   {
+    "hz": "业务",
+    "py": "yèwù",
+    "vi": "nghiệp vụ, công việc chuyên môn",
+    "hv": "nghiệp vụ",
+    "ex": {
+     "zh": "新员工要先熟悉公司的业务。",
+     "py": "Xīn yuángōng yào xiān shúxī gōngsī de yèwù.",
+     "vi": "Nhân viên mới phải làm quen với nghiệp vụ của công ty trước."
+    }
+   },
+   {
+    "hz": "熟练",
+    "py": "shúliàn",
+    "vi": "thành thạo",
+    "hv": "thục luyện",
+    "ex": {
+     "zh": "她打字非常熟练。",
+     "py": "Tā dǎzì fēicháng shúliàn.",
+     "vi": "Cô ấy đánh máy rất thành thạo."
+    }
+   },
+   {
+    "hz": "主任",
+    "py": "zhǔrèn",
+    "vi": "chủ nhiệm, trưởng phòng",
+    "hv": "chủ nhiệm",
+    "ex": {
+     "zh": "办公室主任让我明天早点儿来。",
+     "py": "Bàngōngshì zhǔrèn ràng wǒ míngtiān zǎo diǎnr lái.",
+     "vi": "Chánh văn phòng bảo tôi mai đến sớm một chút."
+    }
+   },
+   {
+    "hz": "咨询",
+    "py": "zīxún",
+    "vi": "tư vấn, hỏi ý kiến",
+    "hv": "tư tuân",
+    "ex": {
+     "zh": "有问题可以打电话咨询。",
+     "py": "Yǒu wèntí kěyǐ dǎ diànhuà zīxún.",
+     "vi": "Có thắc mắc có thể gọi điện hỏi."
+    }
+   },
+   {
+    "hz": "征求",
+    "py": "zhēngqiú",
+    "vi": "xin (ý kiến), thăm dò",
+    "hv": "trưng cầu",
+    "ex": {
+     "zh": "经理向大家征求意见。",
+     "py": "Jīnglǐ xiàng dàjiā zhēngqiú yìjiàn.",
+     "vi": "Giám đốc xin ý kiến mọi người."
+    }
+   },
+   {
+    "hz": "资格",
+    "py": "zīgé",
+    "vi": "tư cách, điều kiện (đủ để làm gì)",
+    "hv": "tư cách",
+    "ex": {
+     "zh": "他还没有参加考试的资格。",
+     "py": "Tā hái méiyǒu cānjiā kǎoshì de zīgé.",
+     "vi": "Anh ấy chưa đủ điều kiện dự thi."
+    }
+   },
+   {
+    "hz": "学历",
+    "py": "xuélì",
+    "vi": "trình độ học vấn, bằng cấp",
+    "hv": "học lịch",
+    "ex": {
+     "zh": "这份工作要求本科以上学历。",
+     "py": "Zhè fèn gōngzuò yāoqiú běnkē yǐshàng xuélì.",
+     "vi": "Công việc này yêu cầu bằng đại học trở lên."
+    }
+   },
+   {
+    "hz": "推荐",
+    "py": "tuījiàn",
+    "vi": "giới thiệu, đề cử",
+    "hv": "suy tiến",
+    "ex": {
+     "zh": "老师推荐我来这家公司实习。",
+     "py": "Lǎoshī tuījiàn wǒ lái zhè jiā gōngsī shíxí.",
+     "vi": "Thầy giới thiệu tôi đến công ty này thực tập."
+    }
+   },
+   {
+    "hz": "虚心",
+    "py": "xūxīn",
+    "vi": "khiêm tốn, cầu thị",
+    "hv": "hư tâm",
+    "ex": {
+     "zh": "他很虚心，总是向同事请教。",
+     "py": "Tā hěn xūxīn, zǒngshì xiàng tóngshì qǐngjiào.",
+     "vi": "Anh ấy rất cầu thị, luôn hỏi han đồng nghiệp."
+    }
+   },
+   {
+    "hz": "询问",
+    "py": "xúnwèn",
+    "vi": "hỏi, hỏi thăm",
+    "hv": "tuân vấn",
+    "ex": {
+     "zh": "服务员询问客人有什么需要。",
+     "py": "Fúwùyuán xúnwèn kèrén yǒu shénme xūyào.",
+     "vi": "Nhân viên hỏi khách cần gì."
+    }
+   },
+   {
+    "hz": "一再",
+    "py": "yízài",
+    "vi": "nhiều lần, hết lần này đến lần khác",
+    "hv": "nhất tái",
+    "ex": {
+     "zh": "主任一再提醒我们注意细节。",
+     "py": "Zhǔrèn yízài tíxǐng wǒmen zhùyì xìjié.",
+     "vi": "Trưởng phòng nhiều lần nhắc chúng tôi chú ý chi tiết."
+    }
+   }
+  ],
+  "grammar": [
+   {
+    "point": "对于 + đối tượng，……",
+    "explain": "对于 nghĩa là “đối với…”, giới thiệu đối tượng được bàn tới, hay đặt đầu câu, văn viết. Gần giống 对, nhưng 对 dùng được với người là đối tượng của hành động (对我笑), còn 对于 thì không.",
+    "examples": [
+     {
+      "zh": "对于新员工来说，熟悉业务最重要。",
+      "py": "Duìyú xīn yuángōng lái shuō, shúxī yèwù zuì zhòngyào.",
+      "vi": "Đối với nhân viên mới, làm quen nghiệp vụ là quan trọng nhất."
+     },
+     {
+      "zh": "对于这个问题，大家的看法不一样。",
+      "py": "Duìyú zhège wèntí, dàjiā de kànfǎ bù yíyàng.",
+      "vi": "Đối với vấn đề này, mọi người có cách nhìn khác nhau."
+     }
+    ]
+   },
+   {
+    "point": "特意 + động từ",
+    "explain": "特意 nghĩa là “cố ý, chuyên để, đặc biệt vì…”, nhấn mạnh làm việc gì đó riêng vì một mục đích hoặc một người. Gần nghĩa 特地.",
+    "examples": [
+     {
+      "zh": "这是我特意为你准备的资料。",
+      "py": "Zhè shì wǒ tèyì wèi nǐ zhǔnbèi de zīliào.",
+      "vi": "Đây là tài liệu tôi đặc biệt chuẩn bị cho bạn."
+     },
+     {
+      "zh": "他特意早来半小时，想多学点儿东西。",
+      "py": "Tā tèyì zǎo lái bàn xiǎoshí, xiǎng duō xué diǎnr dōngxi.",
+      "vi": "Anh ấy cố ý đến sớm nửa tiếng để học thêm."
+     }
+    ]
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "Hằng",
+    "zh": "实习第一周怎么样？",
+    "py": "Shíxí dì yī zhōu zěnmeyàng?",
+    "vi": "Tuần thực tập đầu tiên thế nào?"
+   },
+   {
+    "who": "马亮",
+    "zh": "很忙。我还不熟练，常常要询问同事。",
+    "py": "Hěn máng. Wǒ hái bù shúliàn, chángcháng yào xúnwèn tóngshì.",
+    "vi": "Bận lắm. Tớ chưa thành thạo, thường phải hỏi đồng nghiệp."
+   },
+   {
+    "who": "Hằng",
+    "zh": "你们主任对你好吗？",
+    "py": "Nǐmen zhǔrèn duì nǐ hǎo ma?",
+    "vi": "Trưởng phòng đối xử với cậu tốt không?"
+   },
+   {
+    "who": "马亮",
+    "zh": "很好。他特意给我讲了公司的业务，还一再说有问题随时咨询他。",
+    "py": "Hěn hǎo. Tā tèyì gěi wǒ jiǎng le gōngsī de yèwù, hái yízài shuō yǒu wèntí suíshí zīxún tā.",
+    "vi": "Tốt lắm. Anh ấy đặc biệt giảng cho tớ về nghiệp vụ công ty, còn nhiều lần nói có gì cứ hỏi anh ấy."
+   },
+   {
+    "who": "Hằng",
+    "zh": "是谁推荐你去的？",
+    "py": "Shì shéi tuījiàn nǐ qù de?",
+    "vi": "Ai giới thiệu cậu đến đó?"
+   },
+   {
+    "who": "马亮",
+    "zh": "我们老师。不过他们一般要求研究生学历，我本来没有资格。",
+    "py": "Wǒmen lǎoshī. Búguò tāmen yìbān yāoqiú yánjiūshēng xuélì, wǒ běnlái méiyǒu zīgé.",
+    "vi": "Thầy bọn tớ. Nhưng họ thường yêu cầu bằng thạc sĩ, vốn dĩ tớ không đủ điều kiện."
+   },
+   {
+    "who": "Hằng",
+    "zh": "对于实习生来说，机会很难得，你要虚心学习。",
+    "py": "Duìyú shíxíshēng lái shuō, jīhuì hěn nándé, nǐ yào xūxīn xuéxí.",
+    "vi": "Đối với thực tập sinh, cơ hội rất hiếm, cậu phải khiêm tốn học hỏi."
+   },
+   {
+    "who": "马亮",
+    "zh": "对。昨天开会，主任还征求了我的意见呢！",
+    "py": "Duì. Zuótiān kāihuì, zhǔrèn hái zhēngqiú le wǒ de yìjiàn ne!",
+    "vi": "Ừ. Hôm qua họp, trưởng phòng còn hỏi ý kiến tớ nữa!"
+   }
+  ],
+  "write": [
+   "实",
+   "习",
+   "业",
+   "务",
+   "熟"
+  ]
+ },
+ {
+  "title": "Rắc rối với máy tính",
+  "titleZh": "电脑出了问题",
+  "goal": "Nói về thao tác máy tính, tìm kiếm, tải về, đăng ký tài khoản và tín hiệu mạng.",
+  "vocab": [
+   {
+    "hz": "鼠标",
+    "py": "shǔbiāo",
+    "vi": "chuột máy tính",
+    "hv": "thử tiêu",
+    "ex": {
+     "zh": "鼠标坏了，我只好用键盘。",
+     "py": "Shǔbiāo huài le, wǒ zhǐhǎo yòng jiànpán.",
+     "vi": "Chuột hỏng rồi, tôi đành dùng bàn phím."
+    }
+   },
+   {
+    "hz": "输入",
+    "py": "shūrù",
+    "vi": "nhập (dữ liệu, chữ)",
+    "hv": "thâu nhập",
+    "ex": {
+     "zh": "请输入你的手机号码。",
+     "py": "Qǐng shūrù nǐ de shǒujī hàomǎ.",
+     "vi": "Vui lòng nhập số điện thoại của bạn."
+    }
+   },
+   {
+    "hz": "下载",
+    "py": "xiàzài",
+    "vi": "tải xuống",
+    "hv": "hạ tải",
+    "ex": {
+     "zh": "这个软件可以免费下载。",
+     "py": "Zhège ruǎnjiàn kěyǐ miǎnfèi xiàzài.",
+     "vi": "Phần mềm này có thể tải miễn phí."
+    }
+   },
+   {
+    "hz": "搜索",
+    "py": "sōusuǒ",
+    "vi": "tìm kiếm",
+    "hv": "sưu tác",
+    "ex": {
+     "zh": "不认识的词可以上网搜索一下。",
+     "py": "Bú rènshi de cí kěyǐ shàngwǎng sōusuǒ yíxià.",
+     "vi": "Từ không biết có thể lên mạng tìm một chút."
+    }
+   },
+   {
+    "hz": "显示",
+    "py": "xiǎnshì",
+    "vi": "hiển thị; cho thấy",
+    "hv": "hiển thị",
+    "ex": {
+     "zh": "屏幕上显示“密码错误”。",
+     "py": "Píngmù shang xiǎnshì “mìmǎ cuòwù”.",
+     "vi": "Trên màn hình hiện “sai mật khẩu”."
+    }
+   },
+   {
+    "hz": "信号",
+    "py": "xìnhào",
+    "vi": "tín hiệu, sóng",
+    "hv": "tín hiệu",
+    "ex": {
+     "zh": "这里手机信号不太好。",
+     "py": "Zhèlǐ shǒujī xìnhào bú tài hǎo.",
+     "vi": "Ở đây sóng điện thoại không tốt lắm."
+    }
+   },
+   {
+    "hz": "数码",
+    "py": "shùmǎ",
+    "vi": "kỹ thuật số",
+    "hv": "số mã",
+    "ex": {
+     "zh": "他很喜欢买数码产品。",
+     "py": "Tā hěn xǐhuan mǎi shùmǎ chǎnpǐn.",
+     "vi": "Anh ấy rất thích mua đồ công nghệ số."
+    }
+   },
+   {
+    "hz": "注册",
+    "py": "zhùcè",
+    "vi": "đăng ký (tài khoản, nhập học)",
+    "hv": "chú sách",
+    "ex": {
+     "zh": "注册账号只需要一分钟。",
+     "py": "Zhùcè zhànghào zhǐ xūyào yì fēnzhōng.",
+     "vi": "Đăng ký tài khoản chỉ mất một phút."
+    }
+   },
+   {
+    "hz": "账户",
+    "py": "zhànghù",
+    "vi": "tài khoản",
+    "hv": "trướng hộ",
+    "ex": {
+     "zh": "钱已经转到你的账户里了。",
+     "py": "Qián yǐjīng zhuǎn dào nǐ de zhànghù li le.",
+     "vi": "Tiền đã chuyển vào tài khoản của bạn rồi."
+    }
+   },
+   {
+    "hz": "字幕",
+    "py": "zìmù",
+    "vi": "phụ đề",
+    "hv": "tự mạc",
+    "ex": {
+     "zh": "看中文电影时，我习惯打开字幕。",
+     "py": "Kàn Zhōngwén diànyǐng shí, wǒ xíguàn dǎkāi zìmù.",
+     "vi": "Khi xem phim tiếng Trung, tôi quen bật phụ đề."
+    }
+   },
+   {
+    "hz": "随身",
+    "py": "suíshēn",
+    "vi": "mang theo người",
+    "hv": "tùy thân",
+    "ex": {
+     "zh": "出门要随身带好证件。",
+     "py": "Chūmén yào suíshēn dài hǎo zhèngjiàn.",
+     "vi": "Ra ngoài phải mang theo giấy tờ bên người."
+    }
+   },
+   {
+    "hz": "私人",
+    "py": "sīrén",
+    "vi": "cá nhân, riêng tư",
+    "hv": "tư nhân",
+    "ex": {
+     "zh": "这是我的私人电脑，里面有很多照片。",
+     "py": "Zhè shì wǒ de sīrén diànnǎo, lǐmiàn yǒu hěn duō zhàopiàn.",
+     "vi": "Đây là máy tính cá nhân của tôi, bên trong có nhiều ảnh."
+    }
+   }
+  ],
+  "grammar": [
+   {
+    "point": "稍微 + động từ / tính từ + 一点儿 / 一下",
+    "explain": "稍微 nghĩa là “hơi, một chút”, chỉ mức độ nhỏ. Sau động từ hoặc tính từ thường có 一点儿, 一下, 一些 hoặc lặp động từ đi kèm.",
+    "examples": [
+     {
+      "zh": "你稍微等一下，电脑马上就好。",
+      "py": "Nǐ shāowēi děng yíxià, diànnǎo mǎshàng jiù hǎo.",
+      "vi": "Bạn chờ chút, máy tính sắp xong rồi."
+     },
+     {
+      "zh": "字幕稍微大一点儿就更清楚了。",
+      "py": "Zìmù shāowēi dà yìdiǎnr jiù gèng qīngchu le.",
+      "vi": "Phụ đề to hơn một chút thì rõ hơn."
+     }
+    ]
+   },
+   {
+    "point": "碰巧",
+    "explain": "碰巧 nghĩa là “vừa khéo, tình cờ đúng lúc”, chỉ việc xảy ra trùng hợp ngoài dự tính. Đứng trước động từ hoặc đầu câu.",
+    "examples": [
+     {
+      "zh": "我碰巧也要去那儿，一起走吧。",
+      "py": "Wǒ pèngqiǎo yě yào qù nàr, yìqǐ zǒu ba.",
+      "vi": "Tôi tình cờ cũng phải đi đó, đi cùng nhé."
+     },
+     {
+      "zh": "碰巧他是电脑专业的，帮我修好了。",
+      "py": "Pèngqiǎo tā shì diànnǎo zhuānyè de, bāng wǒ xiū hǎo le.",
+      "vi": "Vừa khéo anh ấy học ngành máy tính, sửa giúp tôi xong rồi."
+     }
+    ]
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "Thuận",
+    "zh": "帮帮我，我的鼠标突然不动了。",
+    "py": "Bāngbang wǒ, wǒ de shǔbiāo tūrán bú dòng le.",
+    "vi": "Giúp tớ với, chuột của tớ tự nhiên không chạy."
+   },
+   {
+    "who": "欧阳",
+    "zh": "你稍微等一下，我看看。电脑上显示什么？",
+    "py": "Nǐ shāowēi děng yíxià, wǒ kànkan. Diànnǎo shang xiǎnshì shénme?",
+    "vi": "Cậu chờ chút, để tớ xem. Máy hiện gì?"
+   },
+   {
+    "who": "Thuận",
+    "zh": "它让我下载一个新的程序。",
+    "py": "Tā ràng wǒ xiàzài yí ge xīn de chéngxù.",
+    "vi": "Nó bảo tớ tải một chương trình mới."
+   },
+   {
+    "who": "欧阳",
+    "zh": "先搜索一下，看看这个程序安全不安全。",
+    "py": "Xiān sōusuǒ yíxià, kànkan zhège chéngxù ānquán bu ānquán.",
+    "vi": "Tìm kiếm trước đã, xem chương trình này có an toàn không."
+   },
+   {
+    "who": "Thuận",
+    "zh": "还要注册账户，输入银行卡号。",
+    "py": "Hái yào zhùcè zhànghù, shūrù yínhángkǎ hào.",
+    "vi": "Còn phải đăng ký tài khoản, nhập số thẻ ngân hàng."
+   },
+   {
+    "who": "欧阳",
+    "zh": "千万别输入！这是你的私人信息。碰巧我昨天也遇到过，是假的。",
+    "py": "Qiānwàn bié shūrù! Zhè shì nǐ de sīrén xìnxī. Pèngqiǎo wǒ zuótiān yě yùdào guo, shì jiǎ de.",
+    "vi": "Đừng nhập! Đó là thông tin cá nhân của cậu. Vừa khéo hôm qua tớ cũng gặp, là giả đấy."
+   },
+   {
+    "who": "Thuận",
+    "zh": "好险！那我关掉它。我本来只想下载一部带中文字幕的电影。",
+    "py": "Hǎo xiǎn! Nà wǒ guān diào tā. Wǒ běnlái zhǐ xiǎng xiàzài yí bù dài Zhōngwén zìmù de diànyǐng.",
+    "vi": "Nguy hiểm thật! Vậy tớ tắt nó. Tớ vốn chỉ muốn tải một bộ phim có phụ đề tiếng Trung."
+   },
+   {
+    "who": "欧阳",
+    "zh": "用我随身带的数码硬盘吧，里面有很多。这儿信号也不好。",
+    "py": "Yòng wǒ suíshēn dài de shùmǎ yìngpán ba, lǐmiàn yǒu hěn duō. Zhèr xìnhào yě bù hǎo.",
+    "vi": "Dùng ổ cứng tớ mang theo đi, trong đó có nhiều. Ở đây sóng cũng yếu."
+   }
+  ],
+  "write": [
+   "鼠",
+   "输",
+   "载",
+   "搜",
+   "显"
+  ]
+ },
+ {
+  "title": "Đi khám bệnh",
+  "titleZh": "去医院看病",
+  "goal": "Mô tả triệu chứng, nghe chẩn đoán và hỏi về cách điều trị.",
+  "vocab": [
+   {
+    "hz": "受伤",
+    "py": "shòushāng",
+    "vi": "bị thương",
+    "hv": "thụ thương",
+    "ex": {
+     "zh": "他踢球的时候受伤了。",
+     "py": "Tā tī qiú de shíhou shòushāng le.",
+     "vi": "Anh ấy bị thương khi đá bóng."
+    }
+   },
+   {
+    "hz": "腰",
+    "py": "yāo",
+    "vi": "eo, thắt lưng",
+    "hv": "yêu",
+    "ex": {
+     "zh": "搬了一天东西，我的腰很疼。",
+     "py": "Bān le yì tiān dōngxi, wǒ de yāo hěn téng.",
+     "vi": "Khuân đồ cả ngày, lưng tôi đau lắm."
+    }
+   },
+   {
+    "hz": "血",
+    "py": "xiě",
+    "vi": "máu (khẩu ngữ đọc xiě, văn viết xuè)",
+    "hv": "huyết",
+    "ex": {
+     "zh": "手指破了，流了一点儿血。",
+     "py": "Shǒuzhǐ pò le, liú le yìdiǎnr xiě.",
+     "vi": "Ngón tay bị rách, chảy chút máu."
+    }
+   },
+   {
+    "hz": "痒",
+    "py": "yǎng",
+    "vi": "ngứa",
+    "hv": "dạng",
+    "ex": {
+     "zh": "被蚊子咬了以后，腿特别痒。",
+     "py": "Bèi wénzi yǎo le yǐhòu, tuǐ tèbié yǎng.",
+     "vi": "Bị muỗi đốt xong, chân ngứa kinh khủng."
+    }
+   },
+   {
+    "hz": "咬",
+    "py": "yǎo",
+    "vi": "cắn",
+    "hv": "giảo",
+    "ex": {
+     "zh": "小心，这只狗会咬人。",
+     "py": "Xiǎoxīn, zhè zhī gǒu huì yǎo rén.",
+     "vi": "Cẩn thận, con chó này cắn người đấy."
+    }
+   },
+   {
+    "hz": "牙齿",
+    "py": "yáchǐ",
+    "vi": "răng",
+    "hv": "nha xỉ",
+    "ex": {
+     "zh": "每天要刷两次牙，保护牙齿。",
+     "py": "Měitiān yào shuā liǎng cì yá, bǎohù yáchǐ.",
+     "vi": "Mỗi ngày phải đánh răng hai lần để bảo vệ răng."
+    }
+   },
+   {
+    "hz": "胃口",
+    "py": "wèikǒu",
+    "vi": "sự thèm ăn; khẩu vị",
+    "hv": "vị khẩu",
+    "ex": {
+     "zh": "最近天气太热，我没什么胃口。",
+     "py": "Zuìjìn tiānqì tài rè, wǒ méi shénme wèikǒu.",
+     "vi": "Dạo này trời nóng quá, tôi chẳng muốn ăn."
+    }
+   },
+   {
+    "hz": "消化",
+    "py": "xiāohuà",
+    "vi": "tiêu hóa",
+    "hv": "tiêu hóa",
+    "ex": {
+     "zh": "吃得太快不容易消化。",
+     "py": "Chī de tài kuài bù róngyì xiāohuà.",
+     "vi": "Ăn nhanh quá thì khó tiêu."
+    }
+   },
+   {
+    "hz": "诊断",
+    "py": "zhěnduàn",
+    "vi": "chẩn đoán",
+    "hv": "chẩn đoán",
+    "ex": {
+     "zh": "医生诊断他得了感冒。",
+     "py": "Yīshēng zhěnduàn tā dé le gǎnmào.",
+     "vi": "Bác sĩ chẩn đoán anh ấy bị cảm."
+    }
+   },
+   {
+    "hz": "治疗",
+    "py": "zhìliáo",
+    "vi": "điều trị, chữa trị",
+    "hv": "trị liệu",
+    "ex": {
+     "zh": "这种病需要长期治疗。",
+     "py": "Zhè zhǒng bìng xūyào chángqī zhìliáo.",
+     "vi": "Bệnh này cần điều trị lâu dài."
+    }
+   },
+   {
+    "hz": "手术",
+    "py": "shǒushù",
+    "vi": "phẫu thuật",
+    "hv": "thủ thuật",
+    "ex": {
+     "zh": "手术很成功，你放心吧。",
+     "py": "Shǒushù hěn chénggōng, nǐ fàngxīn ba.",
+     "vi": "Ca phẫu thuật rất thành công, bạn yên tâm."
+    }
+   },
+   {
+    "hz": "专家",
+    "py": "zhuānjiā",
+    "vi": "chuyên gia",
+    "hv": "chuyên gia",
+    "ex": {
+     "zh": "今天有一位心脏专家来看病。",
+     "py": "Jīntiān yǒu yí wèi xīnzàng zhuānjiā lái kànbìng.",
+     "vi": "Hôm nay có một chuyên gia tim mạch đến khám."
+    }
+   }
+  ],
+  "grammar": [
+   {
+    "point": "估计",
+    "explain": "估计 nghĩa là “đoán chừng, ước tính”, làm động từ đặt trước một mệnh đề: 我估计……. Dùng khi người nói dựa vào tình hình để đoán, mức chắc chắn trung bình.",
+    "examples": [
+     {
+      "zh": "我估计他明天就能出院。",
+      "py": "Wǒ gūjì tā míngtiān jiù néng chūyuàn.",
+      "vi": "Tôi đoán mai anh ấy có thể ra viện."
+     },
+     {
+      "zh": "医生估计治疗要两个星期。",
+      "py": "Yīshēng gūjì zhìliáo yào liǎng ge xīngqī.",
+      "vi": "Bác sĩ ước tính điều trị mất hai tuần."
+     }
+    ]
+   },
+   {
+    "point": "仿佛 + mệnh đề / 似的",
+    "explain": "仿佛 nghĩa là “dường như, như thể”, văn viết, dùng để so sánh hoặc miêu tả cảm giác. Thường đi với 似的 / 一样 ở cuối.",
+    "examples": [
+     {
+      "zh": "疼得厉害的时候，我仿佛连话都说不出来。",
+      "py": "Téng de lìhai de shíhou, wǒ fǎngfú lián huà dōu shuō bu chūlái.",
+      "vi": "Lúc đau dữ dội, tôi như thể không nói nổi thành lời."
+     },
+     {
+      "zh": "吃了药以后，他仿佛换了一个人似的。",
+      "py": "Chī le yào yǐhòu, tā fǎngfú huàn le yí ge rén shìde.",
+      "vi": "Uống thuốc xong, anh ấy như thể thành một người khác."
+     }
+    ]
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "医生",
+    "zh": "你哪儿不舒服？",
+    "py": "Nǐ nǎr bù shūfu?",
+    "vi": "Anh khó chịu ở đâu?"
+   },
+   {
+    "who": "Toàn",
+    "zh": "我的腰前几天受伤了，一直很疼，晚上睡不着。",
+    "py": "Wǒ de yāo qián jǐ tiān shòushāng le, yìzhí hěn téng, wǎnshang shuì bu zháo.",
+    "vi": "Lưng tôi bị thương mấy hôm trước, đau suốt, tối không ngủ được."
+   },
+   {
+    "who": "医生",
+    "zh": "胃口怎么样？消化好吗？",
+    "py": "Wèikǒu zěnmeyàng? Xiāohuà hǎo ma?",
+    "vi": "Ăn uống thế nào? Tiêu hóa tốt không?"
+   },
+   {
+    "who": "Toàn",
+    "zh": "不太好，吃什么都没味道，仿佛嘴里都是苦的。",
+    "py": "Bú tài hǎo, chī shénme dōu méi wèidao, fǎngfú zuǐ li dōu shì kǔ de.",
+    "vi": "Không tốt lắm, ăn gì cũng nhạt, như thể miệng toàn vị đắng."
+   },
+   {
+    "who": "医生",
+    "zh": "先去验个血，再拍个片子。",
+    "py": "Xiān qù yàn ge xiě, zài pāi ge piānzi.",
+    "vi": "Đi xét nghiệm máu trước, rồi chụp phim."
+   },
+   {
+    "who": "Toàn",
+    "zh": "大夫，需要做手术吗？",
+    "py": "Dàifu, xūyào zuò shǒushù ma?",
+    "vi": "Thưa bác sĩ, có cần phẫu thuật không?"
+   },
+   {
+    "who": "医生",
+    "zh": "我估计不用。等结果出来，我请骨科专家再诊断一下。",
+    "py": "Wǒ gūjì bú yòng. Děng jiéguǒ chūlái, wǒ qǐng gǔkē zhuānjiā zài zhěnduàn yíxià.",
+    "vi": "Tôi đoán là không. Chờ có kết quả, tôi mời chuyên gia khoa xương chẩn đoán lại."
+   },
+   {
+    "who": "Toàn",
+    "zh": "好的。另外，我被虫子咬了，皮肤很痒，牙齿也有点儿疼，能一起治疗吗？",
+    "py": "Hǎo de. Lìngwài, wǒ bèi chóngzi yǎo le, pífū hěn yǎng, yáchǐ yě yǒudiǎnr téng, néng yìqǐ zhìliáo ma?",
+    "vi": "Vâng. Ngoài ra, tôi bị côn trùng cắn, da ngứa lắm, răng cũng hơi đau, chữa luôn được không?"
+   }
+  ],
+  "write": [
+   "腰",
+   "血",
+   "痒",
+   "咬",
+   "齿"
+  ]
+ },
+ {
+  "title": "Nông sản và thực phẩm",
+  "titleZh": "农产品与食物",
+  "goal": "Nói về nguồn gốc lương thực, nguyên liệu, dinh dưỡng và cách chọn thực phẩm.",
+  "vocab": [
+   {
+    "hz": "食物",
+    "py": "shíwù",
+    "vi": "thức ăn, thực phẩm",
+    "hv": "thực vật",
+    "ex": {
+     "zh": "健康的食物不一定好吃。",
+     "py": "Jiànkāng de shíwù bù yídìng hǎochī.",
+     "vi": "Thực phẩm lành mạnh chưa chắc đã ngon."
+    }
+   },
+   {
+    "hz": "种类",
+    "py": "zhǒnglèi",
+    "vi": "chủng loại, loại",
+    "hv": "chủng loại",
+    "ex": {
+     "zh": "超市里水果的种类很多。",
+     "py": "Chāoshì li shuǐguǒ de zhǒnglèi hěn duō.",
+     "vi": "Trong siêu thị có nhiều loại hoa quả."
+    }
+   },
+   {
+    "hz": "土豆",
+    "py": "tǔdòu",
+    "vi": "khoai tây",
+    "hv": "thổ đậu",
+    "ex": {
+     "zh": "我最喜欢吃妈妈做的土豆丝。",
+     "py": "Wǒ zuì xǐhuan chī māma zuò de tǔdòusī.",
+     "vi": "Tôi thích nhất món khoai tây sợi mẹ làm."
+    }
+   },
+   {
+    "hz": "玉米",
+    "py": "yùmǐ",
+    "vi": "ngô, bắp",
+    "hv": "ngọc mễ",
+    "ex": {
+     "zh": "夏天的玉米又甜又嫩。",
+     "py": "Xiàtiān de yùmǐ yòu tián yòu nèn.",
+     "vi": "Ngô mùa hè vừa ngọt vừa non."
+    }
+   },
+   {
+    "hz": "小麦",
+    "py": "xiǎomài",
+    "vi": "lúa mì",
+    "hv": "tiểu mạch",
+    "ex": {
+     "zh": "北方人的主食大多用小麦做。",
+     "py": "Běifāng rén de zhǔshí dàduō yòng xiǎomài zuò.",
+     "vi": "Món chính của người phương Bắc phần lớn làm từ lúa mì."
+    }
+   },
+   {
+    "hz": "猪",
+    "py": "zhū",
+    "vi": "lợn, heo",
+    "hv": "trư",
+    "ex": {
+     "zh": "这个农民养了二十头猪。",
+     "py": "Zhège nóngmín yǎng le èrshí tóu zhū.",
+     "vi": "Người nông dân này nuôi hai mươi con lợn."
+    }
+   },
+   {
+    "hz": "桃",
+    "py": "táo",
+    "vi": "quả đào",
+    "hv": "đào",
+    "ex": {
+     "zh": "这些桃是从山上摘的。",
+     "py": "Zhèxiē táo shì cóng shān shang zhāi de.",
+     "vi": "Những quả đào này hái trên núi."
+    }
+   },
+   {
+    "hz": "闻",
+    "py": "wén",
+    "vi": "ngửi; nghe",
+    "hv": "văn",
+    "ex": {
+     "zh": "你闻闻，这个面包真香！",
+     "py": "Nǐ wénwen, zhège miànbāo zhēn xiāng!",
+     "vi": "Bạn ngửi xem, bánh mì này thơm thật!"
+    }
+   },
+   {
+    "hz": "原料",
+    "py": "yuánliào",
+    "vi": "nguyên liệu",
+    "hv": "nguyên liệu",
+    "ex": {
+     "zh": "做豆腐的原料是黄豆。",
+     "py": "Zuò dòufu de yuánliào shì huángdòu.",
+     "vi": "Nguyên liệu làm đậu phụ là đậu nành."
+    }
+   },
+   {
+    "hz": "吸收",
+    "py": "xīshōu",
+    "vi": "hấp thụ",
+    "hv": "hấp thu",
+    "ex": {
+     "zh": "这种营养很容易被身体吸收。",
+     "py": "Zhè zhǒng yíngyǎng hěn róngyì bèi shēntǐ xīshōu.",
+     "vi": "Chất dinh dưỡng này rất dễ được cơ thể hấp thụ."
+    }
+   },
+   {
+    "hz": "重量",
+    "py": "zhòngliàng",
+    "vi": "trọng lượng, cân nặng",
+    "hv": "trọng lượng",
+    "ex": {
+     "zh": "这箱玉米的重量是二十公斤。",
+     "py": "Zhè xiāng yùmǐ de zhòngliàng shì èrshí gōngjīn.",
+     "vi": "Thùng ngô này nặng hai mươi cân."
+    }
+   }
+  ],
+  "grammar": [
+   {
+    "point": "A 取决于 B",
+    "explain": "取决于 nghĩa là “phụ thuộc vào, do… quyết định”, văn viết. Trước nó là kết quả, sau nó là yếu tố quyết định.",
+    "examples": [
+     {
+      "zh": "食物的味道主要取决于原料。",
+      "py": "Shíwù de wèidao zhǔyào qǔjué yú yuánliào.",
+      "vi": "Vị món ăn chủ yếu phụ thuộc vào nguyên liệu."
+     },
+     {
+      "zh": "今年的收成取决于天气。",
+      "py": "Jīnnián de shōuchéng qǔjué yú tiānqì.",
+      "vi": "Mùa màng năm nay phụ thuộc vào thời tiết."
+     }
+    ]
+   },
+   {
+    "point": "A 有助于 B",
+    "explain": "有助于 nghĩa là “có ích cho, giúp cho…”, văn viết. Sau nó là động từ hoặc danh từ chỉ kết quả tốt: 有助于消化, 有助于健康.",
+    "examples": [
+     {
+      "zh": "多吃水果有助于身体吸收营养。",
+      "py": "Duō chī shuǐguǒ yǒuzhù yú shēntǐ xīshōu yíngyǎng.",
+      "vi": "Ăn nhiều hoa quả giúp cơ thể hấp thụ dinh dưỡng."
+     },
+     {
+      "zh": "吃饭前散散步有助于增加胃口。",
+      "py": "Chīfàn qián sànsan bù yǒuzhù yú zēngjiā wèikǒu.",
+      "vi": "Đi dạo trước bữa ăn giúp ăn ngon miệng hơn."
+     }
+    ]
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "Hiền",
+    "zh": "爷爷，您家种了这么多玉米！",
+    "py": "Yéye, nín jiā zhòng le zhème duō yùmǐ!",
+    "vi": "Ông ơi, nhà ông trồng nhiều ngô thế!"
+   },
+   {
+    "who": "赵爷爷",
+    "zh": "是啊，还有小麦和土豆，后面还养着几头猪。",
+    "py": "Shì a, hái yǒu xiǎomài hé tǔdòu, hòumiàn hái yǎng zhe jǐ tóu zhū.",
+    "vi": "Ừ, còn có lúa mì với khoai tây, đằng sau còn nuôi mấy con lợn."
+   },
+   {
+    "who": "Hiền",
+    "zh": "今年收成怎么样？",
+    "py": "Jīnnián shōuchéng zěnmeyàng?",
+    "vi": "Năm nay được mùa không ạ?"
+   },
+   {
+    "who": "赵爷爷",
+    "zh": "还不知道，取决于下个月的天气。",
+    "py": "Hái bù zhīdào, qǔjué yú xià ge yuè de tiānqì.",
+    "vi": "Chưa biết được, còn tùy thời tiết tháng sau."
+   },
+   {
+    "who": "Hiền",
+    "zh": "您闻闻，这些桃真香。",
+    "py": "Nín wénwen, zhèxiē táo zhēn xiāng.",
+    "vi": "Ông ngửi xem, mấy quả đào này thơm quá."
+   },
+   {
+    "who": "赵爷爷",
+    "zh": "这些桃是工厂要的，是做果汁的原料。按重量卖。",
+    "py": "Zhèxiē táo shì gōngchǎng yào de, shì zuò guǒzhī de yuánliào. Àn zhòngliàng mài.",
+    "vi": "Đào này nhà máy đặt, làm nguyên liệu nước ép. Bán theo cân."
+   },
+   {
+    "who": "Hiền",
+    "zh": "城里人越来越重视食物的种类和营养了。",
+    "py": "Chéng li rén yuè lái yuè zhòngshì shíwù de zhǒnglèi hé yíngyǎng le.",
+    "vi": "Người thành phố ngày càng chú trọng loại thực phẩm và dinh dưỡng."
+   },
+   {
+    "who": "赵爷爷",
+    "zh": "对，自己种的东西新鲜，吃了有助于身体吸收营养。",
+    "py": "Duì, zìjǐ zhòng de dōngxi xīnxiān, chī le yǒuzhù yú shēntǐ xīshōu yíngyǎng.",
+    "vi": "Đúng, đồ tự trồng tươi, ăn vào giúp cơ thể hấp thụ dinh dưỡng."
+   }
+  ],
+  "write": [
+   "食",
+   "米",
+   "麦",
+   "猪",
+   "桃"
+  ]
+ },
+ {
+  "title": "Gia đình ba thế hệ",
+  "titleZh": "三代同堂",
+  "goal": "Nói về quan hệ trong gia đình, chăm sóc con nhỏ và hiếu thảo với ông bà.",
+  "vocab": [
+   {
+    "hz": "长辈",
+    "py": "zhǎngbèi",
+    "vi": "bậc trên, người lớn tuổi trong nhà",
+    "hv": "trưởng bối",
+    "ex": {
+     "zh": "过年的时候要给长辈拜年。",
+     "py": "Guònián de shíhou yào gěi zhǎngbèi bàinián.",
+     "vi": "Tết phải chúc Tết người lớn trong nhà."
+    }
+   },
+   {
+    "hz": "孝顺",
+    "py": "xiàoshùn",
+    "vi": "hiếu thảo",
+    "hv": "hiếu thuận",
+    "ex": {
+     "zh": "他很孝顺，每个周末都回家看父母。",
+     "py": "Tā hěn xiàoshùn, měi ge zhōumò dōu huí jiā kàn fùmǔ.",
+     "vi": "Anh ấy rất hiếu thảo, cuối tuần nào cũng về thăm bố mẹ."
+    }
+   },
+   {
+    "hz": "疼爱",
+    "py": "téng'ài",
+    "vi": "thương yêu, cưng chiều",
+    "hv": "đông ái",
+    "ex": {
+     "zh": "奶奶最疼爱小孙子。",
+     "py": "Nǎinai zuì téng'ài xiǎo sūnzi.",
+     "vi": "Bà nội cưng nhất đứa cháu nhỏ."
+    }
+   },
+   {
+    "hz": "太太",
+    "py": "tàitai",
+    "vi": "vợ; bà (gọi phụ nữ đã có chồng)",
+    "hv": "thái thái",
+    "ex": {
+     "zh": "我太太是中学老师。",
+     "py": "Wǒ tàitai shì zhōngxué lǎoshī.",
+     "vi": "Vợ tôi là giáo viên trung học."
+    }
+   },
+   {
+    "hz": "体贴",
+    "py": "tǐtiē",
+    "vi": "quan tâm chu đáo, ân cần",
+    "hv": "thể thiếp",
+    "ex": {
+     "zh": "她丈夫很体贴，经常帮她做家务。",
+     "py": "Tā zhàngfu hěn tǐtiē, jīngcháng bāng tā zuò jiāwù.",
+     "vi": "Chồng cô ấy rất chu đáo, hay giúp cô làm việc nhà."
+    }
+   },
+   {
+    "hz": "温柔",
+    "py": "wēnróu",
+    "vi": "dịu dàng",
+    "hv": "ôn nhu",
+    "ex": {
+     "zh": "妈妈说话总是很温柔。",
+     "py": "Māma shuōhuà zǒngshì hěn wēnróu.",
+     "vi": "Mẹ nói chuyện lúc nào cũng dịu dàng."
+    }
+   },
+   {
+    "hz": "兄弟",
+    "py": "xiōngdì",
+    "vi": "anh em trai",
+    "hv": "huynh đệ",
+    "ex": {
+     "zh": "他们兄弟俩长得很像。",
+     "py": "Tāmen xiōngdì liǎ zhǎng de hěn xiàng.",
+     "vi": "Hai anh em họ trông rất giống nhau."
+    }
+   },
+   {
+    "hz": "调皮",
+    "py": "tiáopí",
+    "vi": "nghịch ngợm",
+    "hv": "điều bì",
+    "ex": {
+     "zh": "这个孩子太调皮了，一分钟也坐不住。",
+     "py": "Zhège háizi tài tiáopí le, yì fēnzhōng yě zuò bu zhù.",
+     "vi": "Đứa bé này nghịch quá, một phút cũng không ngồi yên."
+    }
+   },
+   {
+    "hz": "幼儿园",
+    "py": "yòu'éryuán",
+    "vi": "trường mầm non",
+    "hv": "ấu nhi viên",
+    "ex": {
+     "zh": "我每天早上送女儿去幼儿园。",
+     "py": "Wǒ měitiān zǎoshang sòng nǚ'ér qù yòu'éryuán.",
+     "vi": "Sáng nào tôi cũng đưa con gái đi mẫu giáo."
+    }
+   },
+   {
+    "hz": "玩具",
+    "py": "wánjù",
+    "vi": "đồ chơi",
+    "hv": "ngoạn cụ",
+    "ex": {
+     "zh": "地上到处都是孩子的玩具。",
+     "py": "Dì shang dàochù dōu shì háizi de wánjù.",
+     "vi": "Trên sàn khắp nơi là đồ chơi của con."
+    }
+   },
+   {
+    "hz": "委屈",
+    "py": "wěiqu",
+    "vi": "tủi thân, ấm ức",
+    "hv": "ủy khuất",
+    "ex": {
+     "zh": "被老师批评了，她觉得很委屈。",
+     "py": "Bèi lǎoshī pīpíng le, tā juéde hěn wěiqu.",
+     "vi": "Bị cô giáo phê bình, cô bé thấy rất tủi thân."
+    }
+   }
+  ],
+  "grammar": [
+   {
+    "point": "格外 + tính từ / động từ tâm lý",
+    "explain": "格外 nghĩa là “đặc biệt, hơn hẳn bình thường”, nhấn mạnh mức độ vượt so với lúc thường hoặc so với cái khác. Gần nghĩa 特别, văn viết hơn.",
+    "examples": [
+     {
+      "zh": "过年的时候，家里格外热闹。",
+      "py": "Guònián de shíhou, jiā li géwài rènao.",
+      "vi": "Dịp Tết, trong nhà đặc biệt rộn ràng."
+     },
+     {
+      "zh": "奶奶对小孙子格外疼爱。",
+      "py": "Nǎinai duì xiǎo sūnzi géwài téng'ài.",
+      "vi": "Bà nội đặc biệt cưng đứa cháu nhỏ."
+     }
+    ]
+   },
+   {
+    "point": "赶紧 + động từ",
+    "explain": "赶紧 nghĩa là “mau, vội, tranh thủ ngay”, thúc giục làm ngay kẻo muộn. Dùng được trong câu cầu khiến (你赶紧去吧) và câu kể. Khác 赶快 ít: 赶紧 khẩu ngữ hơn.",
+    "examples": [
+     {
+      "zh": "孩子哭了，妈妈赶紧把他抱起来。",
+      "py": "Háizi kū le, māma gǎnjǐn bǎ tā bào qǐlái.",
+      "vi": "Con khóc, mẹ vội bế nó lên."
+     },
+     {
+      "zh": "快八点了，赶紧送孩子去幼儿园。",
+      "py": "Kuài bā diǎn le, gǎnjǐn sòng háizi qù yòu'éryuán.",
+      "vi": "Sắp tám giờ rồi, mau đưa con đi nhà trẻ."
+     }
+    ]
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "奶奶",
+    "zh": "小宝，快八点了，赶紧把玩具收起来，去幼儿园了。",
+    "py": "Xiǎobǎo, kuài bā diǎn le, gǎnjǐn bǎ wánjù shōu qǐlái, qù yòu'éryuán le.",
+    "vi": "Tiểu Bảo, sắp tám giờ rồi, mau cất đồ chơi đi mẫu giáo nào."
+   },
+   {
+    "who": "小宝",
+    "zh": "我不去！哥哥抢我的车。",
+    "py": "Wǒ bú qù! Gēge qiǎng wǒ de chē.",
+    "vi": "Con không đi! Anh giành xe của con."
+   },
+   {
+    "who": "奶奶",
+    "zh": "别委屈了，奶奶给你买个新的。你们兄弟俩要好好儿玩儿。",
+    "py": "Bié wěiqu le, nǎinai gěi nǐ mǎi ge xīn de. Nǐmen xiōngdì liǎ yào hǎohāor wánr.",
+    "vi": "Đừng tủi thân nữa, bà mua cho cái mới. Hai anh em phải chơi ngoan."
+   },
+   {
+    "who": "Việt",
+    "zh": "妈，您别太疼爱他们了，他们会越来越调皮的。",
+    "py": "Mā, nín bié tài téng'ài tāmen le, tāmen huì yuè lái yuè tiáopí de.",
+    "vi": "Mẹ ơi, mẹ đừng chiều chúng quá, chúng sẽ càng ngày càng nghịch."
+   },
+   {
+    "who": "奶奶",
+    "zh": "孙子嘛，长辈当然要疼。",
+    "py": "Sūnzi ma, zhǎngbèi dāngrán yào téng.",
+    "vi": "Cháu mà, người lớn đương nhiên phải thương."
+   },
+   {
+    "who": "Việt",
+    "zh": "我太太说您昨天腰疼，今天好点儿了吗？",
+    "py": "Wǒ tàitai shuō nín zuótiān yāo téng, jīntiān hǎo diǎnr le ma?",
+    "vi": "Vợ con bảo hôm qua mẹ đau lưng, hôm nay đỡ chưa ạ?"
+   },
+   {
+    "who": "奶奶",
+    "zh": "好多了。你太太又温柔又体贴，一早就给我买了药。",
+    "py": "Hǎo duō le. Nǐ tàitai yòu wēnróu yòu tǐtiē, yì zǎo jiù gěi wǒ mǎi le yào.",
+    "vi": "Đỡ nhiều rồi. Vợ con vừa dịu dàng vừa chu đáo, sáng sớm đã mua thuốc cho mẹ."
+   },
+   {
+    "who": "Việt",
+    "zh": "她一向很孝顺。今天是您生日，晚上全家一起吃饭，一定格外热闹。",
+    "py": "Tā yíxiàng hěn xiàoshùn. Jīntiān shì nín shēngrì, wǎnshang quán jiā yìqǐ chīfàn, yídìng géwài rènao.",
+    "vi": "Cô ấy luôn hiếu thảo. Hôm nay sinh nhật mẹ, tối cả nhà ăn cơm, chắc chắn rất vui."
+   }
+  ],
+  "write": [
+   "孝",
+   "顺",
+   "兄",
+   "弟",
+   "玩"
+  ]
+ },
+ {
+  "title": "Mua sắm ở chợ",
+  "titleZh": "在市场购物",
+  "goal": "Mặc cả, hỏi giá, lấy hóa đơn và nói về đồ trang sức, thời trang.",
+  "vocab": [
+   {
+    "hz": "市场",
+    "py": "shìchǎng",
+    "vi": "chợ; thị trường",
+    "hv": "thị trường",
+    "ex": {
+     "zh": "周末我常去附近的市场买菜。",
+     "py": "Zhōumò wǒ cháng qù fùjìn de shìchǎng mǎi cài.",
+     "vi": "Cuối tuần tôi hay ra chợ gần nhà mua thức ăn."
+    }
+   },
+   {
+    "hz": "讨价还价",
+    "py": "tǎojià-huánjià",
+    "vi": "mặc cả",
+    "hv": "thảo giá hoàn giá",
+    "ex": {
+     "zh": "在这个市场买东西可以讨价还价。",
+     "py": "Zài zhège shìchǎng mǎi dōngxi kěyǐ tǎojià-huánjià.",
+     "vi": "Mua đồ ở chợ này có thể mặc cả."
+    }
+   },
+   {
+    "hz": "收据",
+    "py": "shōujù",
+    "vi": "biên nhận, biên lai",
+    "hv": "thu cứ",
+    "ex": {
+     "zh": "付钱以后，请给我一张收据。",
+     "py": "Fù qián yǐhòu, qǐng gěi wǒ yì zhāng shōujù.",
+     "vi": "Trả tiền xong, xin cho tôi một tờ biên lai."
+    }
+   },
+   {
+    "hz": "税",
+    "py": "shuì",
+    "vi": "thuế",
+    "hv": "thuế",
+    "ex": {
+     "zh": "这个价格已经包括税了。",
+     "py": "Zhège jiàgé yǐjīng bāokuò shuì le.",
+     "vi": "Giá này đã bao gồm thuế."
+    }
+   },
+   {
+    "hz": "支票",
+    "py": "zhīpiào",
+    "vi": "séc, chi phiếu",
+    "hv": "chi phiếu",
+    "ex": {
+     "zh": "现在很少有人用支票付款。",
+     "py": "Xiànzài hěn shǎo yǒu rén yòng zhīpiào fùkuǎn.",
+     "vi": "Giờ rất ít người trả bằng séc."
+    }
+   },
+   {
+    "hz": "丝绸",
+    "py": "sīchóu",
+    "vi": "tơ lụa",
+    "hv": "ti trù",
+    "ex": {
+     "zh": "这条丝绸裙子摸起来很舒服。",
+     "py": "Zhè tiáo sīchóu qúnzi mō qǐlái hěn shūfu.",
+     "vi": "Chiếc váy lụa này sờ vào rất dễ chịu."
+    }
+   },
+   {
+    "hz": "围巾",
+    "py": "wéijīn",
+    "vi": "khăn quàng cổ",
+    "hv": "vi cân",
+    "ex": {
+     "zh": "天冷了，戴上围巾吧。",
+     "py": "Tiān lěng le, dài shang wéijīn ba.",
+     "vi": "Trời lạnh rồi, quàng khăn vào đi."
+    }
+   },
+   {
+    "hz": "项链",
+    "py": "xiàngliàn",
+    "vi": "dây chuyền",
+    "hv": "hạng liên",
+    "ex": {
+     "zh": "这条项链是男朋友送给我的。",
+     "py": "Zhè tiáo xiàngliàn shì nánpéngyou sòng gěi wǒ de.",
+     "vi": "Sợi dây chuyền này bạn trai tặng tôi."
+    }
+   },
+   {
+    "hz": "银",
+    "py": "yín",
+    "vi": "bạc (kim loại)",
+    "hv": "ngân",
+    "ex": {
+     "zh": "这个手镯是银的，不太贵。",
+     "py": "Zhège shǒuzhuó shì yín de, bú tài guì.",
+     "vi": "Chiếc vòng tay này bằng bạc, không đắt lắm."
+    }
+   },
+   {
+    "hz": "紫",
+    "py": "zǐ",
+    "vi": "màu tím",
+    "hv": "tử",
+    "ex": {
+     "zh": "她今天穿了一件紫色的毛衣。",
+     "py": "Tā jīntiān chuān le yí jiàn zǐsè de máoyī.",
+     "vi": "Hôm nay cô ấy mặc một chiếc áo len màu tím."
+    }
+   },
+   {
+    "hz": "时尚",
+    "py": "shíshàng",
+    "vi": "thời trang, hợp mốt",
+    "hv": "thời thượng",
+    "ex": {
+     "zh": "这种颜色今年很时尚。",
+     "py": "Zhè zhǒng yánsè jīnnián hěn shíshàng.",
+     "vi": "Màu này năm nay rất hợp mốt."
+    }
+   }
+  ],
+  "grammar": [
+   {
+    "point": "差不多 + số lượng / tính từ",
+    "explain": "差不多 nghĩa là “gần như, xấp xỉ”, làm trạng ngữ trước số lượng, động từ hoặc tính từ: 差不多一百块, 差不多卖完了. Làm vị ngữ thì nghĩa là “gần giống nhau”.",
+    "examples": [
+     {
+      "zh": "这两条围巾的价格差不多。",
+      "py": "Zhè liǎng tiáo wéijīn de jiàgé chàbuduō.",
+      "vi": "Giá hai chiếc khăn này gần như nhau."
+     },
+     {
+      "zh": "我差不多逛了一上午，才买到合适的。",
+      "py": "Wǒ chàbuduō guàng le yí shàngwǔ, cái mǎi dào héshì de.",
+      "vi": "Tôi đi dạo gần cả buổi sáng mới mua được cái vừa ý."
+     }
+    ]
+   },
+   {
+    "point": "看起来……，其实……",
+    "explain": "Vế đầu 看起来 nêu vẻ bề ngoài, vế sau 其实 nói sự thật trái với vẻ ngoài: “trông thì…, thực ra…”. Dùng để sửa ấn tượng ban đầu.",
+    "examples": [
+     {
+      "zh": "这条项链看起来很贵，其实是银的。",
+      "py": "Zhè tiáo xiàngliàn kàn qǐlái hěn guì, qíshí shì yín de.",
+      "vi": "Sợi dây chuyền này trông đắt, thực ra là bạc."
+     },
+     {
+      "zh": "老板看起来很严肃，其实很好说话。",
+      "py": "Lǎobǎn kàn qǐlái hěn yánsù, qíshí hěn hǎo shuōhuà.",
+      "vi": "Ông chủ trông nghiêm, thực ra rất dễ nói chuyện."
+     }
+    ]
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "Uyên",
+    "zh": "老板，这条丝绸围巾多少钱？",
+    "py": "Lǎobǎn, zhè tiáo sīchóu wéijīn duōshao qián?",
+    "vi": "Ông chủ, chiếc khăn lụa này bao nhiêu tiền?"
+   },
+   {
+    "who": "老板",
+    "zh": "三百块。紫色的今年最时尚。",
+    "py": "Sānbǎi kuài. Zǐsè de jīnnián zuì shíshàng.",
+    "vi": "Ba trăm tệ. Màu tím năm nay mốt nhất."
+   },
+   {
+    "who": "Uyên",
+    "zh": "太贵了！别的店差不多两百块。",
+    "py": "Tài guì le! Biéde diàn chàbuduō liǎngbǎi kuài.",
+    "vi": "Đắt quá! Tiệm khác tầm hai trăm thôi."
+   },
+   {
+    "who": "老板",
+    "zh": "您真会讨价还价。那两百五，再送您一条银项链。",
+    "py": "Nín zhēn huì tǎojià-huánjià. Nà liǎngbǎi wǔ, zài sòng nín yì tiáo yín xiàngliàn.",
+    "vi": "Cô mặc cả giỏi thật. Vậy hai trăm năm, tặng thêm một sợi dây chuyền bạc."
+   },
+   {
+    "who": "Uyên",
+    "zh": "这条项链看起来不错，其实是真银的吗？",
+    "py": "Zhè tiáo xiàngliàn kàn qǐlái búcuò, qíshí shì zhēn yín de ma?",
+    "vi": "Dây chuyền này trông được đấy, có phải bạc thật không?"
+   },
+   {
+    "who": "老板",
+    "zh": "放心，我在这个市场卖了十年了。",
+    "py": "Fàngxīn, wǒ zài zhège shìchǎng mài le shí nián le.",
+    "vi": "Yên tâm, tôi bán ở chợ này mười năm rồi."
+   },
+   {
+    "who": "Uyên",
+    "zh": "好吧。价格包括税吗？可以给我开张收据吗？",
+    "py": "Hǎo ba. Jiàgé bāokuò shuì ma? Kěyǐ gěi wǒ kāi zhāng shōujù ma?",
+    "vi": "Được. Giá có gồm thuế không? Ông viết cho tôi tờ biên lai được không?"
+   },
+   {
+    "who": "老板",
+    "zh": "包括。收据没问题。您用手机付吧，我们这儿不收支票。",
+    "py": "Bāokuò. Shōujù méi wèntí. Nín yòng shǒujī fù ba, wǒmen zhèr bù shōu zhīpiào.",
+    "vi": "Có gồm. Biên lai không vấn đề. Cô trả bằng điện thoại nhé, ở đây không nhận séc."
+   }
+  ],
+  "write": [
+   "市",
+   "场",
+   "税",
+   "银",
+   "紫"
+  ]
+ },
+ {
+  "title": "Ôn thi cuối kỳ",
+  "titleZh": "期末复习",
+  "goal": "Nói về đề thi, bài văn, thí nghiệm và cách học khi điểm bị sa sút.",
+  "vocab": [
+   {
+    "hz": "试卷",
+    "py": "shìjuàn",
+    "vi": "bài thi, đề thi",
+    "hv": "thí quyển",
+    "ex": {
+     "zh": "老师正在改我们的试卷。",
+     "py": "Lǎoshī zhèngzài gǎi wǒmen de shìjuàn.",
+     "vi": "Thầy đang chấm bài thi của chúng tôi."
+    }
+   },
+   {
+    "hz": "题目",
+    "py": "tímù",
+    "vi": "đề bài; tiêu đề",
+    "hv": "đề mục",
+    "ex": {
+     "zh": "这道题目太难了，我不会做。",
+     "py": "Zhè dào tímù tài nán le, wǒ bú huì zuò.",
+     "vi": "Đề bài này khó quá, tôi không làm được."
+    }
+   },
+   {
+    "hz": "提纲",
+    "py": "tígāng",
+    "vi": "dàn ý, đề cương",
+    "hv": "đề cương",
+    "ex": {
+     "zh": "写作文以前，最好先写个提纲。",
+     "py": "Xiě zuòwén yǐqián, zuìhǎo xiān xiě ge tígāng.",
+     "vi": "Trước khi viết văn, tốt nhất nên lập dàn ý."
+    }
+   },
+   {
+    "hz": "作文",
+    "py": "zuòwén",
+    "vi": "bài văn; làm văn",
+    "hv": "tác văn",
+    "ex": {
+     "zh": "这次作文的题目是《我的家乡》。",
+     "py": "Zhè cì zuòwén de tímù shì “Wǒ de jiāxiāng”.",
+     "vi": "Đề bài văn lần này là “Quê hương tôi”."
+    }
+   },
+   {
+    "hz": "文学",
+    "py": "wénxué",
+    "vi": "văn học",
+    "hv": "văn học",
+    "ex": {
+     "zh": "她大学学的是中国文学。",
+     "py": "Tā dàxué xué de shì Zhōngguó wénxué.",
+     "vi": "Ở đại học cô ấy học văn học Trung Quốc."
+    }
+   },
+   {
+    "hz": "物理",
+    "py": "wùlǐ",
+    "vi": "vật lý",
+    "hv": "vật lý",
+    "ex": {
+     "zh": "物理是我最头疼的科目。",
+     "py": "Wùlǐ shì wǒ zuì tóuténg de kēmù.",
+     "vi": "Vật lý là môn tôi đau đầu nhất."
+    }
+   },
+   {
+    "hz": "实验",
+    "py": "shíyàn",
+    "vi": "thí nghiệm",
+    "hv": "thực nghiệm",
+    "ex": {
+     "zh": "我们下午要在实验室做实验。",
+     "py": "Wǒmen xiàwǔ yào zài shíyànshì zuò shíyàn.",
+     "vi": "Chiều nay chúng tôi làm thí nghiệm ở phòng thí nghiệm."
+    }
+   },
+   {
+    "hz": "退步",
+    "py": "tuìbù",
+    "vi": "thụt lùi, sa sút",
+    "hv": "thoái bộ",
+    "ex": {
+     "zh": "他这学期成绩退步了不少。",
+     "py": "Tā zhè xuéqī chéngjì tuìbù le bù shǎo.",
+     "vi": "Học kỳ này thành tích của cậu ấy sa sút khá nhiều."
+    }
+   },
+   {
+    "hz": "学问",
+    "py": "xuéwen",
+    "vi": "học vấn, kiến thức",
+    "hv": "học vấn",
+    "ex": {
+     "zh": "王教授很有学问，大家都很尊敬他。",
+     "py": "Wáng jiàoshòu hěn yǒu xuéwen, dàjiā dōu hěn zūnjìng tā.",
+     "vi": "Giáo sư Vương rất uyên bác, ai cũng kính trọng ông."
+    }
+   },
+   {
+    "hz": "疑问",
+    "py": "yíwèn",
+    "vi": "thắc mắc, nghi vấn",
+    "hv": "nghi vấn",
+    "ex": {
+     "zh": "如果还有疑问，下课以后来问我。",
+     "py": "Rúguǒ hái yǒu yíwèn, xiàkè yǐhòu lái wèn wǒ.",
+     "vi": "Nếu còn thắc mắc, tan học đến hỏi tôi."
+    }
+   },
+   {
+    "hz": "文具",
+    "py": "wénjù",
+    "vi": "đồ dùng học tập, văn phòng phẩm",
+    "hv": "văn cụ",
+    "ex": {
+     "zh": "考试只能带笔和简单的文具。",
+     "py": "Kǎoshì zhǐ néng dài bǐ hé jiǎndān de wénjù.",
+     "vi": "Đi thi chỉ được mang bút và đồ dùng đơn giản."
+    }
+   }
+  ],
+  "grammar": [
+   {
+    "point": "越发 + tính từ / động từ",
+    "explain": "越发 nghĩa là “càng thêm, ngày càng”, chỉ mức độ tăng lên so với trước, thường có nguyên nhân ở vế trước. Văn viết hơn 越来越, và không dùng trong cấu trúc 越…越….",
+    "examples": [
+     {
+      "zh": "考试快到了，他越发紧张了。",
+      "py": "Kǎoshì kuài dào le, tā yuèfā jǐnzhāng le.",
+      "vi": "Thi sắp đến, cậu ấy càng thêm căng thẳng."
+     },
+     {
+      "zh": "听了老师的解释，这道题越发清楚了。",
+      "py": "Tīng le lǎoshī de jiěshì, zhè dào tí yuèfā qīngchu le.",
+      "vi": "Nghe thầy giải thích, bài này càng rõ hơn."
+     }
+    ]
+   },
+   {
+    "point": "此外，……",
+    "explain": "此外 nghĩa là “ngoài ra, bên cạnh đó”, đứng đầu vế sau để bổ sung thêm ý, văn viết. Gần nghĩa 另外, 除此以外.",
+    "examples": [
+     {
+      "zh": "考试要带准考证，此外还要带身份证。",
+      "py": "Kǎoshì yào dài zhǔnkǎozhèng, cǐwài hái yào dài shēnfènzhèng.",
+      "vi": "Đi thi phải mang thẻ dự thi, ngoài ra còn phải mang chứng minh thư."
+     },
+     {
+      "zh": "他喜欢文学，此外对历史也很感兴趣。",
+      "py": "Tā xǐhuan wénxué, cǐwài duì lìshǐ yě hěn gǎn xìngqù.",
+      "vi": "Cậu ấy thích văn học, ngoài ra cũng rất quan tâm lịch sử."
+     }
+    ]
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "Tâm",
+    "zh": "我这次物理考试退步了，妈妈很不高兴。",
+    "py": "Wǒ zhè cì wùlǐ kǎoshì tuìbù le, māma hěn bù gāoxìng.",
+    "vi": "Lần thi vật lý này tớ bị tụt điểm, mẹ không vui chút nào."
+   },
+   {
+    "who": "范晨",
+    "zh": "试卷上哪些题目错了？",
+    "py": "Shìjuàn shang nǎxiē tímù cuò le?",
+    "vi": "Trên bài thi sai những câu nào?"
+   },
+   {
+    "who": "Tâm",
+    "zh": "大部分是实验题。我越想越乱，越发不会做了。",
+    "py": "Dà bùfen shì shíyàn tí. Wǒ yuè xiǎng yuè luàn, yuèfā bú huì zuò le.",
+    "vi": "Phần lớn là câu thí nghiệm. Tớ càng nghĩ càng rối, càng không làm được."
+   },
+   {
+    "who": "范晨",
+    "zh": "有疑问就去问李老师，他很有学问，也很耐心。",
+    "py": "Yǒu yíwèn jiù qù wèn Lǐ lǎoshī, tā hěn yǒu xuéwen, yě hěn nàixīn.",
+    "vi": "Có thắc mắc thì đi hỏi thầy Lý, thầy uyên bác lại kiên nhẫn."
+   },
+   {
+    "who": "Tâm",
+    "zh": "好。你呢？文学课的作文写完了吗？",
+    "py": "Hǎo. Nǐ ne? Wénxué kè de zuòwén xiě wán le ma?",
+    "vi": "Được. Còn cậu? Bài văn môn văn học viết xong chưa?"
+   },
+   {
+    "who": "范晨",
+    "zh": "还没有，我先写了个提纲。此外，我还得复习历史。",
+    "py": "Hái méiyǒu, wǒ xiān xiě le ge tígāng. Cǐwài, wǒ hái děi fùxí lìshǐ.",
+    "vi": "Chưa, tớ mới lập dàn ý. Ngoài ra tớ còn phải ôn lịch sử."
+   },
+   {
+    "who": "Tâm",
+    "zh": "我们一起去图书馆复习吧。",
+    "py": "Wǒmen yìqǐ qù túshūguǎn fùxí ba.",
+    "vi": "Mình cùng ra thư viện ôn nhé."
+   },
+   {
+    "who": "范晨",
+    "zh": "好，我先去买点儿文具，笔都用完了。",
+    "py": "Hǎo, wǒ xiān qù mǎi diǎnr wénjù, bǐ dōu yòng wán le.",
+    "vi": "Được, tớ đi mua ít đồ dùng học tập đã, bút hết sạch rồi."
+   }
+  ],
+  "write": [
+   "试",
+   "卷",
+   "题",
+   "纲",
+   "物"
+  ]
+ },
+ {
+  "title": "Kỳ nghỉ hè ở Quế Lâm",
+  "titleZh": "暑假游桂林",
+  "goal": "Đặt phòng, làm thủ tục, tham quan danh thắng và miêu tả cảnh đẹp.",
+  "vocab": [
+   {
+    "hz": "游览",
+    "py": "yóulǎn",
+    "vi": "tham quan, du ngoạn",
+    "hv": "du lãm",
+    "ex": {
+     "zh": "我们打算游览长城。",
+     "py": "Wǒmen dǎsuàn yóulǎn Chángchéng.",
+     "vi": "Chúng tôi định đi tham quan Vạn Lý Trường Thành."
+    }
+   },
+   {
+    "hz": "悠久",
+    "py": "yōujiǔ",
+    "vi": "lâu đời",
+    "hv": "du cửu",
+    "ex": {
+     "zh": "中国有悠久的历史。",
+     "py": "Zhōngguó yǒu yōujiǔ de lìshǐ.",
+     "vi": "Trung Quốc có lịch sử lâu đời."
+    }
+   },
+   {
+    "hz": "优美",
+    "py": "yōuměi",
+    "vi": "đẹp, duyên dáng",
+    "hv": "ưu mỹ",
+    "ex": {
+     "zh": "这里的风景十分优美。",
+     "py": "Zhèlǐ de fēngjǐng shífēn yōuměi.",
+     "vi": "Phong cảnh ở đây vô cùng đẹp."
+    }
+   },
+   {
+    "hz": "预订",
+    "py": "yùdìng",
+    "vi": "đặt trước",
+    "hv": "dự đính",
+    "ex": {
+     "zh": "我已经在网上预订了酒店。",
+     "py": "Wǒ yǐjīng zài wǎngshang yùdìng le jiǔdiàn.",
+     "vi": "Tôi đã đặt khách sạn trên mạng rồi."
+    }
+   },
+   {
+    "hz": "证件",
+    "py": "zhèngjiàn",
+    "vi": "giấy tờ tùy thân",
+    "hv": "chứng kiện",
+    "ex": {
+     "zh": "请出示您的证件。",
+     "py": "Qǐng chūshì nín de zhèngjiàn.",
+     "vi": "Xin xuất trình giấy tờ của ông/bà."
+    }
+   },
+   {
+    "hz": "手续",
+    "py": "shǒuxù",
+    "vi": "thủ tục",
+    "hv": "thủ tục",
+    "ex": {
+     "zh": "办完入住手续，我们就去吃饭。",
+     "py": "Bàn wán rùzhù shǒuxù, wǒmen jiù qù chīfàn.",
+     "vi": "Làm xong thủ tục nhận phòng, chúng ta đi ăn."
+    }
+   },
+   {
+    "hz": "夏令营",
+    "py": "xiàlìngyíng",
+    "vi": "trại hè",
+    "hv": "hạ lệnh doanh",
+    "ex": {
+     "zh": "儿子参加了学校的夏令营。",
+     "py": "Érzi cānjiā le xuéxiào de xiàlìngyíng.",
+     "vi": "Con trai tham gia trại hè của trường."
+    }
+   },
+   {
+    "hz": "天空",
+    "py": "tiānkōng",
+    "vi": "bầu trời",
+    "hv": "thiên không",
+    "ex": {
+     "zh": "雨停了，天空出现了彩虹。",
+     "py": "Yǔ tíng le, tiānkōng chūxiàn le cǎihóng.",
+     "vi": "Mưa tạnh, trên bầu trời xuất hiện cầu vồng."
+    }
+   },
+   {
+    "hz": "雾",
+    "py": "wù",
+    "vi": "sương mù",
+    "hv": "vụ",
+    "ex": {
+     "zh": "早上雾很大，看不清对面的山。",
+     "py": "Zǎoshang wù hěn dà, kàn bu qīng duìmiàn de shān.",
+     "vi": "Sáng sương mù dày, không nhìn rõ núi đối diện."
+    }
+   },
+   {
+    "hz": "台阶",
+    "py": "táijiē",
+    "vi": "bậc thềm, bậc thang",
+    "hv": "đài giai",
+    "ex": {
+     "zh": "爬了五百个台阶，我们才到山顶。",
+     "py": "Pá le wǔbǎi ge táijiē, wǒmen cái dào shāndǐng.",
+     "vi": "Leo năm trăm bậc thang chúng tôi mới lên tới đỉnh."
+    }
+   },
+   {
+    "hz": "位置",
+    "py": "wèizhi",
+    "vi": "vị trí",
+    "hv": "vị trí",
+    "ex": {
+     "zh": "酒店的位置很好，离车站很近。",
+     "py": "Jiǔdiàn de wèizhi hěn hǎo, lí chēzhàn hěn jìn.",
+     "vi": "Vị trí khách sạn rất tốt, gần nhà ga."
+    }
+   }
+  ],
+  "grammar": [
+   {
+    "point": "以……而闻名",
+    "explain": "Nghĩa là “nổi tiếng nhờ/bởi…”, văn viết. Sau 以 là đặc điểm làm nên tiếng tăm. Cũng nói gọn: 以……闻名.",
+    "examples": [
+     {
+      "zh": "桂林以山水而闻名。",
+      "py": "Guìlín yǐ shānshuǐ ér wénmíng.",
+      "vi": "Quế Lâm nổi tiếng bởi non nước."
+     },
+     {
+      "zh": "这家饭馆以烤鸭闻名全国。",
+      "py": "Zhè jiā fànguǎn yǐ kǎoyā wénmíng quánguó.",
+      "vi": "Nhà hàng này nổi tiếng cả nước nhờ vịt quay."
+     }
+    ]
+   },
+   {
+    "point": "一路上",
+    "explain": "一路上 nghĩa là “suốt dọc đường, cả chặng đường”, làm trạng ngữ chỉ thời gian/không gian trong lúc đi. Hay đi với 都 / 一直.",
+    "examples": [
+     {
+      "zh": "一路上我们都在聊天，一点儿也不累。",
+      "py": "Yílù shang wǒmen dōu zài liáotiān, yìdiǎnr yě bú lèi.",
+      "vi": "Suốt đường chúng tôi trò chuyện, chẳng thấy mệt chút nào."
+     },
+     {
+      "zh": "一路上的风景都很优美。",
+      "py": "Yílù shang de fēngjǐng dōu hěn yōuměi.",
+      "vi": "Phong cảnh dọc đường đều rất đẹp."
+     }
+    ]
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "Phương",
+    "zh": "我已经预订好了酒店，位置就在漓江边上。",
+    "py": "Wǒ yǐjīng yùdìng hǎo le jiǔdiàn, wèizhi jiù zài Lí Jiāng biān shang.",
+    "vi": "Tớ đặt xong khách sạn rồi, ngay bên sông Ly."
+   },
+   {
+    "who": "邓凯",
+    "zh": "太好了！桂林以山水而闻名，我早就想来游览了。",
+    "py": "Tài hǎo le! Guìlín yǐ shānshuǐ ér wénmíng, wǒ zǎo jiù xiǎng lái yóulǎn le.",
+    "vi": "Tuyệt quá! Quế Lâm nổi tiếng nhờ non nước, tớ muốn đến tham quan lâu rồi."
+   },
+   {
+    "who": "Phương",
+    "zh": "办入住手续要证件，你带护照了吗？",
+    "py": "Bàn rùzhù shǒuxù yào zhèngjiàn, nǐ dài hùzhào le ma?",
+    "vi": "Làm thủ tục nhận phòng cần giấy tờ, cậu mang hộ chiếu chưa?"
+   },
+   {
+    "who": "邓凯",
+    "zh": "带了。明天去哪儿？",
+    "py": "Dài le. Míngtiān qù nǎr?",
+    "vi": "Mang rồi. Mai đi đâu?"
+   },
+   {
+    "who": "Phương",
+    "zh": "先爬山。听说要走一千多个台阶，山顶可以看到整个城市。",
+    "py": "Xiān pá shān. Tīngshuō yào zǒu yìqiān duō ge táijiē, shāndǐng kěyǐ kàndào zhěnggè chéngshì.",
+    "vi": "Leo núi trước. Nghe nói phải đi hơn một nghìn bậc, trên đỉnh nhìn thấy cả thành phố."
+   },
+   {
+    "who": "邓凯",
+    "zh": "早上雾大不大？我想拍蓝色的天空。",
+    "py": "Zǎoshang wù dà bu dà? Wǒ xiǎng pāi lánsè de tiānkōng.",
+    "vi": "Sáng có nhiều sương mù không? Tớ muốn chụp trời xanh."
+   },
+   {
+    "who": "Phương",
+    "zh": "最好下午去。这座城市历史悠久，一路上还有很多古老的建筑。",
+    "py": "Zuìhǎo xiàwǔ qù. Zhè zuò chéngshì lìshǐ yōujiǔ, yílù shang hái yǒu hěn duō gǔlǎo de jiànzhù.",
+    "vi": "Tốt nhất đi buổi chiều. Thành phố này lịch sử lâu đời, dọc đường còn nhiều công trình cổ."
+   },
+   {
+    "who": "邓凯",
+    "zh": "风景这么优美，明年我想带儿子来参加夏令营。",
+    "py": "Fēngjǐng zhème yōuměi, míngnián wǒ xiǎng dài érzi lái cānjiā xiàlìngyíng.",
+    "vi": "Phong cảnh đẹp thế, năm sau tớ muốn đưa con trai đến dự trại hè."
+   }
+  ],
+  "write": [
+   "游",
+   "览",
+   "悠",
+   "雾",
+   "阶"
+  ]
+ },
+ {
+  "title": "Một vụ cháy trong khu phố",
+  "titleZh": "小区着火了",
+  "goal": "Kể lại sự cố: cháy, trộm cắp, đuổi bắt và thiệt hại.",
+  "vocab": [
+   {
+    "hz": "着火",
+    "py": "zháohuǒ",
+    "vi": "bốc cháy, cháy",
+    "hv": "trứ hỏa",
+    "ex": {
+     "zh": "楼下的饭馆着火了！",
+     "py": "Lóuxià de fànguǎn zháohuǒ le!",
+     "vi": "Quán ăn dưới tầng bị cháy rồi!"
+    }
+   },
+   {
+    "hz": "逃",
+    "py": "táo",
+    "vi": "chạy trốn, thoát",
+    "hv": "đào",
+    "ex": {
+     "zh": "大家迅速从楼里逃了出来。",
+     "py": "Dàjiā xùnsù cóng lóu li táo le chūlái.",
+     "vi": "Mọi người nhanh chóng thoát ra khỏi tòa nhà."
+    }
+   },
+   {
+    "hz": "迅速",
+    "py": "xùnsù",
+    "vi": "nhanh chóng, mau lẹ",
+    "hv": "tấn tốc",
+    "ex": {
+     "zh": "消防员迅速赶到了现场。",
+     "py": "Xiāofángyuán xùnsù gǎndào le xiànchǎng.",
+     "vi": "Lính cứu hỏa nhanh chóng đến hiện trường."
+    }
+   },
+   {
+    "hz": "行动",
+    "py": "xíngdòng",
+    "vi": "hành động; đi lại",
+    "hv": "hành động",
+    "ex": {
+     "zh": "警察马上采取了行动。",
+     "py": "Jǐngchá mǎshàng cǎiqǔ le xíngdòng.",
+     "vi": "Cảnh sát lập tức hành động."
+    }
+   },
+   {
+    "hz": "阻止",
+    "py": "zǔzhǐ",
+    "vi": "ngăn cản, ngăn chặn",
+    "hv": "trở chỉ",
+    "ex": {
+     "zh": "他想进去拿东西，被大家阻止了。",
+     "py": "Tā xiǎng jìnqu ná dōngxi, bèi dàjiā zǔzhǐ le.",
+     "vi": "Anh ấy muốn vào lấy đồ, bị mọi người ngăn lại."
+    }
+   },
+   {
+    "hz": "偷",
+    "py": "tōu",
+    "vi": "ăn trộm, lấy trộm; lén",
+    "hv": "thâu",
+    "ex": {
+     "zh": "有人趁乱偷了她的手机。",
+     "py": "Yǒu rén chèn luàn tōu le tā de shǒujī.",
+     "vi": "Có kẻ nhân lúc lộn xộn trộm điện thoại của cô ấy."
+    }
+   },
+   {
+    "hz": "追",
+    "py": "zhuī",
+    "vi": "đuổi theo",
+    "hv": "truy",
+    "ex": {
+     "zh": "保安一直追到了马路对面。",
+     "py": "Bǎo'ān yìzhí zhuī dào le mǎlù duìmiàn.",
+     "vi": "Bảo vệ đuổi theo tận bên kia đường."
+    }
+   },
+   {
+    "hz": "抓",
+    "py": "zhuā",
+    "vi": "bắt, tóm; nắm",
+    "hv": "trảo",
+    "ex": {
+     "zh": "小偷最后被警察抓住了。",
+     "py": "Xiǎotōu zuìhòu bèi jǐngchá zhuā zhù le.",
+     "vi": "Tên trộm cuối cùng bị cảnh sát tóm được."
+    }
+   },
+   {
+    "hz": "意外",
+    "py": "yìwài",
+    "vi": "bất ngờ; sự cố",
+    "hv": "ý ngoại",
+    "ex": {
+     "zh": "这次着火完全是个意外。",
+     "py": "Zhè cì zháohuǒ wánquán shì ge yìwài.",
+     "vi": "Vụ cháy lần này hoàn toàn là sự cố."
+    }
+   },
+   {
+    "hz": "造成",
+    "py": "zàochéng",
+    "vi": "gây ra",
+    "hv": "tạo thành",
+    "ex": {
+     "zh": "大雨造成了交通堵塞。",
+     "py": "Dàyǔ zàochéng le jiāotōng dǔsè.",
+     "vi": "Mưa lớn gây tắc đường."
+    }
+   },
+   {
+    "hz": "损失",
+    "py": "sǔnshī",
+    "vi": "tổn thất, thiệt hại",
+    "hv": "tổn thất",
+    "ex": {
+     "zh": "这场火造成的损失很大。",
+     "py": "Zhè chǎng huǒ zàochéng de sǔnshī hěn dà.",
+     "vi": "Thiệt hại do trận cháy này gây ra rất lớn."
+    }
+   }
+  ],
+  "grammar": [
+   {
+    "point": "眼看 + (就) + sự việc sắp xảy ra",
+    "explain": "眼看 nghĩa là “trông thấy sắp…, chỉ chốc lát nữa là…”, chỉ việc sắp xảy ra ngay trước mắt, thường đi với 就 / 要…了.",
+    "examples": [
+     {
+      "zh": "眼看火就要烧到二楼了。",
+      "py": "Yǎnkàn huǒ jiù yào shāo dào èr lóu le.",
+      "vi": "Trông thấy lửa sắp lan lên tầng hai."
+     },
+     {
+      "zh": "眼看要下雨了，我们赶紧回家吧。",
+      "py": "Yǎnkàn yào xià yǔ le, wǒmen gǎnjǐn huí jiā ba.",
+      "vi": "Sắp mưa đến nơi rồi, mau về nhà thôi."
+     }
+    ]
+   },
+   {
+    "point": "好不容易 / 好容易 + động từ",
+    "explain": "Cả hai đều nghĩa là “vất vả lắm mới…, mãi mới…”, nhấn mạnh việc đạt được rất khó khăn. Chú ý: 好容易 ở đây cũng mang nghĩa “không dễ”, không phải “rất dễ”. Vế sau thường có 才.",
+    "examples": [
+     {
+      "zh": "我好不容易才从人群里挤了出来。",
+      "py": "Wǒ hǎobù róngyì cái cóng rénqún li jǐ le chūlái.",
+      "vi": "Tôi vất vả lắm mới chen ra khỏi đám đông."
+     },
+     {
+      "zh": "警察好容易才抓住了小偷。",
+      "py": "Jǐngchá hǎo róngyì cái zhuā zhù le xiǎotōu.",
+      "vi": "Cảnh sát mãi mới bắt được tên trộm."
+     }
+    ]
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "Kiên",
+    "zh": "你听说了吗？昨晚楼下的饭馆着火了。",
+    "py": "Nǐ tīngshuō le ma? Zuówǎn lóuxià de fànguǎn zháohuǒ le.",
+    "vi": "Cậu nghe chưa? Tối qua quán ăn dưới tầng bị cháy."
+   },
+   {
+    "who": "钱敏",
+    "zh": "听说了！眼看火就要烧到我们楼了，大家都赶紧往外逃。",
+    "py": "Tīngshuō le! Yǎnkàn huǒ jiù yào shāo dào wǒmen lóu le, dàjiā dōu gǎnjǐn wǎng wài táo.",
+    "vi": "Nghe rồi! Lửa sắp lan sang tòa nhà mình, mọi người vội chạy ra ngoài."
+   },
+   {
+    "who": "Kiên",
+    "zh": "有人受伤吗？",
+    "py": "Yǒu rén shòushāng ma?",
+    "vi": "Có ai bị thương không?"
+   },
+   {
+    "who": "钱敏",
+    "zh": "没有。消防员行动很迅速，十分钟就到了。",
+    "py": "Méiyǒu. Xiāofángyuán xíngdòng hěn xùnsù, shí fēnzhōng jiù dào le.",
+    "vi": "Không. Lính cứu hỏa hành động rất nhanh, mười phút đã tới."
+   },
+   {
+    "who": "Kiên",
+    "zh": "我还听说有人趁乱偷东西？",
+    "py": "Wǒ hái tīngshuō yǒu rén chèn luàn tōu dōngxi?",
+    "vi": "Tớ còn nghe nói có kẻ nhân lúc loạn trộm đồ?"
+   },
+   {
+    "who": "钱敏",
+    "zh": "对，保安追了两条街，好不容易才把他抓住。",
+    "py": "Duì, bǎo'ān zhuī le liǎng tiáo jiē, hǎobù róngyì cái bǎ tā zhuā zhù.",
+    "vi": "Đúng, bảo vệ đuổi hai con phố, vất vả lắm mới tóm được hắn."
+   },
+   {
+    "who": "Kiên",
+    "zh": "饭馆老板的损失一定很大吧。",
+    "py": "Fànguǎn lǎobǎn de sǔnshī yídìng hěn dà ba.",
+    "vi": "Thiệt hại của chủ quán chắc lớn lắm nhỉ."
+   },
+   {
+    "who": "钱敏",
+    "zh": "是啊。他想冲进去拿钱，被大家阻止了。听说是厨房的电线造成的意外。",
+    "py": "Shì a. Tā xiǎng chōng jìnqu ná qián, bèi dàjiā zǔzhǐ le. Tīngshuō shì chúfáng de diànxiàn zàochéng de yìwài.",
+    "vi": "Đúng vậy. Ông ấy muốn lao vào lấy tiền, bị mọi người ngăn lại. Nghe nói là sự cố do dây điện trong bếp gây ra."
+   }
+  ],
+  "write": [
+   "火",
+   "逃",
+   "偷",
+   "抓",
+   "追"
+  ]
+ },
+ {
+  "title": "Tin thời sự",
+  "titleZh": "时事新闻",
+  "goal": "Nghe và kể lại tin tức về chính phủ, hội nghị quốc tế và chính sách mới.",
+  "vocab": [
+   {
+    "hz": "政府",
+    "py": "zhèngfǔ",
+    "vi": "chính phủ",
+    "hv": "chính phủ",
+    "ex": {
+     "zh": "政府出台了新的住房政策。",
+     "py": "Zhèngfǔ chūtái le xīn de zhùfáng zhèngcè.",
+     "vi": "Chính phủ ban hành chính sách nhà ở mới."
+    }
+   },
+   {
+    "hz": "总理",
+    "py": "zǒnglǐ",
+    "vi": "thủ tướng",
+    "hv": "tổng lý",
+    "ex": {
+     "zh": "总理参观了一所农村小学。",
+     "py": "Zǒnglǐ cānguān le yì suǒ nóngcūn xiǎoxué.",
+     "vi": "Thủ tướng thăm một trường tiểu học ở nông thôn."
+    }
+   },
+   {
+    "hz": "总统",
+    "py": "zǒngtǒng",
+    "vi": "tổng thống",
+    "hv": "tổng thống",
+    "ex": {
+     "zh": "这个国家每五年选一次总统。",
+     "py": "Zhège guójiā měi wǔ nián xuǎn yí cì zǒngtǒng.",
+     "vi": "Nước này cứ năm năm bầu tổng thống một lần."
+    }
+   },
+   {
+    "hz": "主席",
+    "py": "zhǔxí",
+    "vi": "chủ tịch",
+    "hv": "chủ tịch",
+    "ex": {
+     "zh": "他被选为学生会主席。",
+     "py": "Tā bèi xuǎn wéi xuéshēnghuì zhǔxí.",
+     "vi": "Anh ấy được bầu làm chủ tịch hội sinh viên."
+    }
+   },
+   {
+    "hz": "外交",
+    "py": "wàijiāo",
+    "vi": "ngoại giao",
+    "hv": "ngoại giao",
+    "ex": {
+     "zh": "两国建立外交关系已经五十年了。",
+     "py": "Liǎng guó jiànlì wàijiāo guānxi yǐjīng wǔshí nián le.",
+     "vi": "Hai nước thiết lập quan hệ ngoại giao đã năm mươi năm."
+    }
+   },
+   {
+    "hz": "宣布",
+    "py": "xuānbù",
+    "vi": "tuyên bố, công bố",
+    "hv": "tuyên bố",
+    "ex": {
+     "zh": "公司宣布明年开始招聘新员工。",
+     "py": "Gōngsī xuānbù míngnián kāishǐ zhāopìn xīn yuángōng.",
+     "vi": "Công ty công bố năm sau bắt đầu tuyển nhân viên mới."
+    }
+   },
+   {
+    "hz": "召开",
+    "py": "zhàokāi",
+    "vi": "triệu tập, tổ chức (họp)",
+    "hv": "triệu khai",
+    "ex": {
+     "zh": "会议将在下个月召开。",
+     "py": "Huìyì jiāng zài xià ge yuè zhàokāi.",
+     "vi": "Hội nghị sẽ được tổ chức vào tháng sau."
+    }
+   },
+   {
+    "hz": "形势",
+    "py": "xíngshì",
+    "vi": "tình hình, cục diện",
+    "hv": "hình thế",
+    "ex": {
+     "zh": "现在的经济形势比去年好。",
+     "py": "Xiànzài de jīngjì xíngshì bǐ qùnián hǎo.",
+     "vi": "Tình hình kinh tế hiện nay tốt hơn năm ngoái."
+    }
+   },
+   {
+    "hz": "制定",
+    "py": "zhìdìng",
+    "vi": "xây dựng, đặt ra (kế hoạch, luật)",
+    "hv": "chế định",
+    "ex": {
+     "zh": "学校制定了新的规定。",
+     "py": "Xuéxiào zhìdìng le xīn de guīdìng.",
+     "vi": "Nhà trường đặt ra quy định mới."
+    }
+   },
+   {
+    "hz": "移民",
+    "py": "yímín",
+    "vi": "di cư; người nhập cư",
+    "hv": "di dân",
+    "ex": {
+     "zh": "很多年前，他们全家移民到了加拿大。",
+     "py": "Hěn duō nián qián, tāmen quán jiā yímín dào le Jiānádà.",
+     "vi": "Nhiều năm trước cả nhà họ di cư sang Canada."
+    }
+   },
+   {
+    "hz": "亿",
+    "py": "yì",
+    "vi": "trăm triệu",
+    "hv": "ức",
+    "ex": {
+     "zh": "中国有十四亿人口。",
+     "py": "Zhōngguó yǒu shísì yì rénkǒu.",
+     "vi": "Trung Quốc có một tỷ bốn trăm triệu dân."
+    }
+   }
+  ],
+  "grammar": [
+   {
+    "point": "日益 + tính từ / động từ",
+    "explain": "日益 nghĩa là “ngày một, ngày càng”, văn viết, hay dùng trong tin tức. Đứng trước tính từ hai âm tiết hoặc động từ: 日益严重, 日益增加.",
+    "examples": [
+     {
+      "zh": "两国的关系日益密切。",
+      "py": "Liǎng guó de guānxi rìyì mìqiè.",
+      "vi": "Quan hệ hai nước ngày càng mật thiết."
+     },
+     {
+      "zh": "城市的交通问题日益严重。",
+      "py": "Chéngshì de jiāotōng wèntí rìyì yánzhòng.",
+      "vi": "Vấn đề giao thông đô thị ngày càng nghiêm trọng."
+     }
+    ]
+   },
+   {
+    "point": "为了……起见",
+    "explain": "Nghĩa là “để cho…, vì mục đích…”, giữa 为了 và 起见 thường là tính từ/danh từ như 安全, 方便, 保险. Văn viết, hay gặp trong thông báo.",
+    "examples": [
+     {
+      "zh": "为了安全起见，请大家不要靠近。",
+      "py": "Wèile ānquán qǐjiàn, qǐng dàjiā bú yào kàojìn.",
+      "vi": "Vì an toàn, xin mọi người đừng đến gần."
+     },
+     {
+      "zh": "为了方便起见，会议改在网上召开。",
+      "py": "Wèile fāngbiàn qǐjiàn, huìyì gǎi zài wǎngshang zhàokāi.",
+      "vi": "Để thuận tiện, cuộc họp chuyển sang tổ chức trực tuyến."
+     }
+    ]
+   }
+  ],
+  "dialogue": [
+   {
+    "who": "Sinh",
+    "zh": "你看今天的新闻了吗？总理要出国访问了。",
+    "py": "Nǐ kàn jīntiān de xīnwén le ma? Zǒnglǐ yào chūguó fǎngwèn le.",
+    "vi": "Cậu xem tin hôm nay chưa? Thủ tướng sắp đi thăm nước ngoài."
+   },
+   {
+    "who": "冯娟",
+    "zh": "看了。他要和那个国家的总统见面，讨论外交问题。",
+    "py": "Kàn le. Tā yào hé nàge guójiā de zǒngtǒng jiànmiàn, tǎolùn wàijiāo wèntí.",
+    "vi": "Xem rồi. Ông ấy sẽ gặp tổng thống nước đó, bàn vấn đề ngoại giao."
+   },
+   {
+    "who": "Sinh",
+    "zh": "现在国际形势很复杂，两国的合作日益重要。",
+    "py": "Xiànzài guójì xíngshì hěn fùzá, liǎng guó de hézuò rìyì zhòngyào.",
+    "vi": "Tình hình quốc tế giờ phức tạp, hợp tác hai nước ngày càng quan trọng."
+   },
+   {
+    "who": "冯娟",
+    "zh": "对。另外，政府还宣布要制定新的移民政策。",
+    "py": "Duì. Lìngwài, zhèngfǔ hái xuānbù yào zhìdìng xīn de yímín zhèngcè.",
+    "vi": "Đúng. Ngoài ra chính phủ còn công bố sẽ xây dựng chính sách nhập cư mới."
+   },
+   {
+    "who": "Sinh",
+    "zh": "听说下个月要召开大会讨论这件事。",
+    "py": "Tīngshuō xià ge yuè yào zhàokāi dàhuì tǎolùn zhè jiàn shì.",
+    "vi": "Nghe nói tháng sau sẽ họp đại hội bàn việc này."
+   },
+   {
+    "who": "冯娟",
+    "zh": "是的，国家主席也会参加。",
+    "py": "Shì de, guójiā zhǔxí yě huì cānjiā.",
+    "vi": "Đúng, chủ tịch nước cũng sẽ dự."
+   },
+   {
+    "who": "Sinh",
+    "zh": "为了安全起见，那几天市中心的路都会封。",
+    "py": "Wèile ānquán qǐjiàn, nà jǐ tiān shì zhōngxīn de lù dōu huì fēng.",
+    "vi": "Vì an toàn, mấy hôm đó đường trung tâm thành phố đều bị phong tỏa."
+   },
+   {
+    "who": "冯娟",
+    "zh": "没办法，政府还要投入几亿元改善交通呢。",
+    "py": "Méi bànfǎ, zhèngfǔ hái yào tóurù jǐ yì yuán gǎishàn jiāotōng ne.",
+    "vi": "Đành vậy, chính phủ còn sẽ bỏ ra mấy trăm triệu tệ cải thiện giao thông nữa."
+   }
+  ],
+  "write": [
+   "政",
+   "府",
+   "宣",
+   "布",
+   "亿"
+  ]
+ }
+]

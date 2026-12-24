@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NiHao Việt – Học tiếng Trung từ số 0</title>
+<meta name="description" content="NiHao Việt: học tiếng Trung miễn phí cho người Việt. Phát âm pinyin, cách viết chữ Hán từng nét, từ vựng và ngữ pháp HSK 1–6, thành ngữ, tiếng Trung công việc.">
+<meta name="theme-color" content="#C8261C">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="back" id="backBtn" aria-label="Quay lại" hidden>‹</button>
+  <a class="brand" href="#/"><span class="logo">你</span><span>NiHao <b>Việt</b></span></a>
+  <a class="streak" id="streak" href="#/me" title="Chuỗi ngày học · điểm hôm nay">🔥 0</a>
+</header>
+<main id="app" class="app"></main>
+<nav class="tabbar">
+  <a href="#/" data-tab="home"><span>🏠</span>Học</a>
+  <a href="#/review" data-tab="review"><span>🃏</span>Ôn tập</a>
+  <a href="#/write" data-tab="write"><span>✍️</span>Luyện viết</a>
+  <a href="#/search" data-tab="search"><span>🔎</span>Tra từ</a>
+  <a href="#/me" data-tab="me"><span>👤</span>Của tôi</a>
+</nav>
+<div id="toast" class="toast"></div>
+
+<script src="js/vendor/hanzi-writer.min.js"></script>
+<script src="js/native.js"></script>
+<script src="data/phatam.js"></script>
+<script src="data/net.js"></script>
+<script src="data/hsk1.js"></script>
+<script src="data/giaotiep.js"></script>
+<script src="data/thucte.js" onerror="this.remove()"></script>
+<script src="data/chude1.js" onerror="this.remove()"></script>
+<script src="data/chude2.js" onerror="this.remove()"></script>
+<script src="data/chude3.js" onerror="this.remove()"></script>
+<script src="data/chude4.js" onerror="this.remove()"></script>
+<script src="data/chude5.js" onerror="this.remove()"></script>
+<script src="data/chude6.js" onerror="this.remove()"></script>
+<script src="data/hsk2.js" onerror="this.remove()"></script>
+<script src="data/hsk3.js" onerror="this.remove()"></script>
+<script src="data/hsk4.js" onerror="this.remove()"></script>
+<script src="data/hsk5.js" onerror="this.remove()"></script>
+<script src="data/hsk6.js" onerror="this.remove()"></script>
+<script src="data/nangcao.js" onerror="this.remove()"></script>
+<script src="data/phonthe.js" onerror="this.remove()"></script>
+<script src="data/am/ds.js" onerror="this.remove()"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

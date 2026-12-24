@@ -1,0 +1,4 @@
+HSK6 đợt 4 (N = 4). Làm y như đợt 1–3, theo codex/brief-hsk6-phan.txt:
+- Danh sách: codex/hsk6-parts/dot4-codex.tsv. Ghi ra codex/hsk6-parts/codex-4.json. Chạy node codex/hsk6-parts/gop.js codex-4.json tới khi KHONG LOI (chỉ ghi file codex-4.json).
+- KHÔNG dùng các điểm ngữ pháp sau (Claude dùng đợt này): 自此 有鉴于 曾几何时 既而 岂料 若非 务须 顶多 故而 借此 巴不得 而已 旋即 何其 而后 用以 尤为 亦即 不过是 绝非 起初 末了 足见 俨然 果真 硬是 决不 何须 甚而 由此可见 及其 仍旧 假若 一面……一面.
+- Rút kinh nghiệm từ các đợt trước: Hán Việt là âm Hán Việt thật (丧 nghĩa mất đọc táng); ghi biến điệu 不/一; kết hợp từ phải tự nhiên (đừng ép từ vào câu như 脱离尊重, 严重的死亡); câu Việt dịch đúng sắc thái (不止 = hơn, 简直 ≠ gần như); giải thích ngữ pháp tránh quy tắc tuyệt đối.

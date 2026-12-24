@@ -1,0 +1,25 @@
+VIỆC: Soạn bài HSK 5 cho app "NiHao Việt" (học tiếng Trung cho người Việt). Ba bên cùng soạn: Claude, Codex, Grok. Mỗi bên nhận một danh sách từ riêng và ghi ra một file JSON riêng, không đụng file của bên khác.
+
+ĐẦU RA: một mảng JSON (UTF-8, JSON hợp lệ, không chú thích). Mỗi phần tử là một bài:
+{
+ "title": "tên bài tiếng Việt ngắn (chủ đề tình huống)",
+ "titleZh": "tên bài tiếng Trung",
+ "goal": "một câu: học xong làm được gì",
+ "vocab": [ {"hz":"环境","py":"huánjìng","vi":"môi trường","hv":"hoàn cảnh","ex":{"zh":"…","py":"…","vi":"…"}} ],
+ "grammar": [ {"point":"…","explain":"…","examples":[{"zh":"…","py":"…","vi":"…"},{"zh":"…","py":"…","vi":"…"}]} ],
+ "dialogue": [ {"who":"Lan","zh":"…","py":"…","vi":"…"} ],
+ "write": ["环","境","…"]
+}
+
+QUY TẮC
+- Mỗi bài 11–12 từ, LẤY ĐÚNG từ trong danh sách được giao, gom theo một chủ đề tình huống tự nhiên. Phủ hết danh sách. Không thêm từ ngoài danh sách, không lặp từ.
+- hz giản thể. py có dấu thanh, các âm tiết trong một từ viết liền (dấu nháy khi cần: jī'è). Cẩn thận chữ đa âm. Ghi biến điệu 一/不 theo cách dạy phổ thông (yíyàng, búcuò).
+- hv: âm Hán Việt đúng, số âm tiết = số chữ Hán (vd 环境 → "hoàn cảnh").
+- vi: nghĩa tiếng Việt tự nhiên, ngắn; nhiều nghĩa thì ngăn bằng dấu chấm phẩy.
+- ex: câu ví dụ trình độ HSK5, tự nhiên, PHẢI chứa nguyên chữ hz; py khớp từng chữ (số âm tiết = số chữ Hán); vi dịch sát và tự nhiên.
+- grammar: đúng 2 điểm ngữ pháp/cấu trúc trình độ HSK5 (vd 与其…不如…, 难怪, 何况, 以免, 宁可…也…, 未必, 不见得, 总之, 一旦…就…, 再…也…, 除非…否则…). KHÔNG trùng với điểm đã dạy trong file codex/hsk5-parts/ngu-phap-da-co.txt và không trùng giữa các bài của mình. explain tiếng Việt dễ hiểu, nêu lỗi người Việt hay mắc nếu có. Mỗi điểm 2 ví dụ.
+- dialogue: 8 câu, nhân vật có tên (người Việt và người Trung, vd Lan, Minh, 王老师, 李华), dùng nhiều từ mới của bài; py khớp số chữ.
+- write: 5–6 chữ đơn, mỗi chữ phải có trong hz của một từ trong bài.
+- Không bao giờ in khóa API, mật khẩu.
+
+TỰ KIỂM: nếu chạy được node thì chạy `node codex/hsk5-parts/gop.js <tên-file>.json` ở thư mục gốc dự án, sửa tới khi in "KHONG LOI" (dòng TRUNG TU với bên khác thì báo lại, đừng tự xóa).

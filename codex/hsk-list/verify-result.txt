@@ -1,0 +1,4 @@
+hsk1: bù 39 mục; 4 bài mới; phủ 150/150 mục chuẩn.
+hsk2: bù 30 mục; 3 bài mới; phủ 150/150 mục chuẩn.
+PASS: bài cũ, phạm vi file, phủ từ, trùng từ/point, schema và ví dụ mới.
+Ngoại lệ đã ghi: hsk1-14 có 9 từ; lệnh gốc vẫn báo VD 他 / 她 từ bài cũ.

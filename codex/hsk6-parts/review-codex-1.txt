@@ -1,0 +1,1 @@
+Claude soát codex-1.json: chất lượng tốt. Đã sửa 1 chỗ: #2 弊端 vi "tệ nạn" -> "điều tệ hại; bất cập".

@@ -1,0 +1,6 @@
+VIỆC: Icon app cho app học tiếng Trung "NiHao Việt".
+KHỔ: 1024x1024. Use your image generation tool to make exactly ONE image. Lưu vào thư mục hiện tại tên icon-1024.png.
+HÌNH: icon phẳng hiện đại kiểu app di động, nền đỏ son #D8281E bo góc nhẹ, ở giữa là chữ Hán 你 màu trắng kem nét bút lông đậm, góc dưới phải một ngôi sao vàng nhỏ #F8C820. Đơn giản, đọc rõ ở cỡ 48px.
+CHỮ: chỉ có đúng một chữ 你. Không chữ Latinh, không chữ nào khác.
+CẤM: cờ quốc gia, bản đồ, biểu tượng chính trị, người, logo thương hiệu khác.
+XONG THÌ: in đường dẫn file và 1 dòng tự nhận xét.

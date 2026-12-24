@@ -1,0 +1,9 @@
+{
+  "appId": "vn.nihaoviet.app",
+  "appName": "NiHao Việt",
+  "webDir": "www",
+  "backgroundColor": "#FFF9F2",
+  "android": {
+    "backgroundColor": "#FFF9F2"
+  }
+}

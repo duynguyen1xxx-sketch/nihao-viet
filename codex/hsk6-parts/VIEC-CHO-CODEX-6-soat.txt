@@ -1,0 +1,3 @@
+Soát chéo HSK6 đợt 6: đọc codex/hsk6-parts/claude-6.json (17 bài do Claude viết).
+Kiểm tra: nghĩa tiếng Việt của từ và câu có đúng, tự nhiên không; pinyin và thanh điệu (chú ý biến điệu 一/不); Hán Việt; câu ví dụ có đúng ngữ pháp, tự nhiên với người Trung không; giải thích ngữ pháp có chính xác không.
+KHÔNG sửa file json. Ghi kết quả vào codex/hsk6-parts/review-claude-6.txt, mỗi lỗi 1 dòng: số bài | chỗ sai | sửa thành | lý do. Nếu không có lỗi đáng kể ghi "KHONG CO LOI".

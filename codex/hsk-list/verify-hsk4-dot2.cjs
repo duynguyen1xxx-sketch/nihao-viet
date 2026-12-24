@@ -1,0 +1,20 @@
+const fs=require('fs'),vm=require('vm'),crypto=require('crypto'),assert=require('assert/strict');
+const base=JSON.parse(fs.readFileSync('codex/hsk-list/baseline-hsk4-dot2.json','utf8'));
+const ctx={window:{}};for(const f of fs.readdirSync('data'))vm.runInNewContext(fs.readFileSync('data/'+f,'utf8'),ctx);
+const all=ctx.window.ZH.levels.filter(l=>/^hsk/.test(l.id)),L=all.find(l=>l.id==='hsk4'),added=L.lessons.slice(base.level.lessons.length);
+const lines=f=>{const t=fs.readFileSync('codex/hsk-list/'+f,'utf8').trim();return t?t.split(/\r?\n/):[];};
+const official=lines('hsk4.txt'),done=lines('da-soan-hsk4-dot2.txt'),remaining=lines('con-lai-hsk4.txt');
+assert.equal(official.length,600);assert.equal(new Set(official).size,600);assert.equal(added.length,21);assert.equal(L.lessons.length,52);
+assert.equal(JSON.stringify(L.lessons.slice(0,31)),JSON.stringify(base.level.lessons));
+assert.equal(L.lessons.flatMap(s=>s.vocab).find(v=>v.hz==='垃圾桶').hv,'lạp ngập dũng');
+assert(L.desc.includes('600')&&L.desc.includes('52')&&L.desc.includes('trong lộ trình HSK'));
+for(const [f,hash] of Object.entries(base.hashes))if(f!=='hsk4.js')assert.equal(crypto.createHash('sha256').update(fs.readFileSync('data/'+f,'utf8')).digest('hex'),hash,f);
+const oldWords=new Set(all.flatMap(l=>(l.id==='hsk4'?base.level.lessons:l.lessons).flatMap(s=>s.vocab.map(v=>v.hz))));
+assert.equal(JSON.stringify(base.remaining),JSON.stringify(official.filter(w=>!oldWords.has(w))));assert.equal(JSON.stringify(done),JSON.stringify(base.remaining));
+const newWords=added.flatMap(s=>s.vocab.map(v=>v.hz));assert.equal(newWords.length,231);assert.equal(new Set(newWords).size,231);assert.equal(JSON.stringify([...newWords].sort()),JSON.stringify([...base.remaining].sort()));
+const allWords=new Set(all.flatMap(l=>l.lessons.flatMap(s=>s.vocab.map(v=>v.hz))));assert.equal(official.filter(w=>!allWords.has(w)).length,0);assert.equal(remaining.length,0);
+const points=new Set(all.flatMap(l=>(l.id==='hsk4'?base.level.lessons:l.lessons).flatMap(s=>(s.grammar||[]).map(g=>g.point))));
+const oldExamples=new Set(ctx.window.ZH.levels.flatMap(l=>(l.id==='hsk4'?base.level.lessons:l.lessons||[]).flatMap(s=>[...(s.vocab||[]).map(v=>v.ex?.zh),...(s.dialogue||[]).map(d=>d.zh)])));
+for(const [i,s] of added.entries()){assert.equal(s.id,'hsk4-'+(32+i));assert(s.title&&s.titleZh&&s.goal);assert.equal(s.video,null);assert(s.vocab.length>=11&&s.vocab.length<=12);assert.equal(s.grammar.length,2);for(const g of s.grammar){assert(!points.has(g.point),g.point);points.add(g.point);assert(g.explain);assert.equal(g.examples.length,2);for(const e of g.examples)assert(e.zh&&e.py&&e.vi);}assert.equal(s.dialogue.length,8);assert(s.dialogue.every(d=>d.who&&d.zh&&d.py&&d.vi&&!oldExamples.has(d.zh)));assert(s.write.length>=5&&s.write.length<=6);assert.equal(new Set(s.write).size,s.write.length);for(const c of s.write)assert([...c].length===1&&s.vocab.some(v=>v.hz.includes(c)));for(const v of s.vocab){assert(v.hz&&v.py&&v.vi&&v.hv&&v.ex.zh&&v.ex.py&&v.ex.vi);assert(!/\s/.test(v.py));assert(v.ex.zh.includes(v.hz[0]));assert(!oldExamples.has(v.ex.zh),v.hz);assert(!oldWords.has(v.hz),v.hz);}}
+console.log('KHONG LOI: 21 bai moi / 231 tu; HSK4 52 bai / 583 muc; phu 600/600 tu tren lo trinh; con thieu 0.');
+console.log('Giu nguyen 31 bai cu, lap ngap dung va moi file data khac.');

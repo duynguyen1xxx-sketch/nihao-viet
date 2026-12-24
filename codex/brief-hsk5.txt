@@ -1,0 +1,12 @@
+VIỆC: Soạn khóa HSK 5 cho app "NiHao Việt". Tạo đúng 1 file data/hsk5.js: id "hsk5", order 5.5, title "HSK 5 – Cao cấp", color "#0E7C86", desc ngắn, 10 bài. Chủ đề HSK5 chuẩn: kinh tế xã hội, văn hóa Trung Quốc, công nghệ, môi trường, tâm lý, tin tức, giáo dục, du lịch văn hóa, sức khỏe lối sống, tranh luận ý kiến. Ngữ pháp cấp HSK5 (vd 无论…都, 即使…也, 不仅…而且, 以…为, 由于, 何况, 难怪, 宁可…也不).
+
+YÊU CẦU CHUNG (giống lần trước, nhưng đầy đặn hơn):
+- Đọc KE-HOACH.md, theo đúng mục "Khuôn dữ liệu bài học". Mở data/hsk4.js để xem mẫu bạn đã làm.
+- Mỗi bài 10–12 từ (lần trước bạn chỉ làm 8, lần này phải đủ 10–12), mỗi từ có câu ví dụ ex. 2–3 điểm ngữ pháp, mỗi điểm 2 ví dụ. Hội thoại 6–8 câu. write: 4–6 chữ đơn có trong vocab.
+- Chữ giản thể. Pinyin có dấu thanh, các âm tiết trong một từ viết liền (zhāopìn, không viết zhāo pìn), dùng dấu nháy khi cần (fǎn'ér). Thành ngữ 4 chữ cũng viết liền.
+- hv = âm Hán Việt đúng. vi tự nhiên, ngắn.
+- Không lặp từ đã có trong các file data/*.js khác (kiểm bằng node trước khi xong).
+- video: null. File JS hợp lệ theo mẫu (window.ZH = window.ZH || { levels: [] }).levels.push({...});
+- KHÔNG sửa file nào khác.
+TỰ KIỂM: node -e "global.window={};const fs=require('fs');for(const f of fs.readdirSync('data'))require('./data/'+f);const seen={};for(const l of window.ZH.levels)for(const s of l.lessons)for(const v of s.vocab||[]){if(seen[v.hz])console.log('TRUNG',v.hz,seen[v.hz],s.id);seen[v.hz]=s.id}"
+XONG THÌ: in số bài, số từ, và 3 chỗ còn chưa chắc.

@@ -1,0 +1,5 @@
+Việc chờ Codex (khi có credit lại):
+Soát chéo 19 bài Claude đợt 3, nay ở data/hsk5.js là các bài có id trùng với bài trong
+codex/hsk5-parts/da-gop/claude-3a.json và claude-3b.json.
+Định dạng báo cáo như codex/hsk5-parts/review-claude-2.md, ghi ra codex/hsk5-parts/review-claude-3.md.
+KHÔNG sửa file. Claude sẽ áp góp ý vào data/hsk5.js, nâng sw.js rồi deploy.

@@ -1,0 +1,357 @@
+hsk1-01	Người + 好
+hsk1-01	们 – số nhiều
+hsk1-02	A 是 B
+hsk1-02	Câu hỏi với 吗
+hsk1-02	Câu hỏi với 什么
+hsk1-03	Ghép số
+hsk1-03	几 và 多少
+hsk1-04	有 / 没有
+hsk1-04	Số + lượng từ + danh từ
+hsk1-04	A 的 B
+hsk1-05	Thứ tự lớn → nhỏ
+hsk1-05	星期 + số
+hsk1-05	Thời gian đứng trước động từ
+hsk1-06	想 + động từ
+hsk1-06	呢 – hỏi lại “còn … thì sao?”
+hsk1-07	太 … 了
+hsk1-07	这 / 那 + lượng từ + danh từ
+hsk1-07	Đọc giá tiền
+hsk1-08	A 在 + nơi chốn
+hsk1-08	在 + nơi chốn + động từ
+hsk1-08	Nơi chốn + 有 + vật
+hsk1-09	会 + động từ
+hsk1-09	Tính từ làm vị ngữ: 很 + tính từ
+hsk1-10	坐 + phương tiện + 去 + nơi
+hsk1-10	了 – việc đã xảy ra
+hsk1-11	Chủ ngữ số nhiều + 都 + vị ngữ
+hsk1-11	哪 + lượng từ + danh từ？
+hsk1-12	谁 thay cho người cần hỏi
+hsk1-12	Danh từ + 和 + danh từ
+hsk1-13	Danh từ chỉ vật + 上 / 下
+hsk1-13	不 + động từ: thói quen hoặc ý định phủ định
+hsk1-14	请 + động từ: lời mời, lời nhờ
+hsk1-14	能 + động từ: điều kiện cho phép
+hsk2-01	Tính từ + 的
+hsk2-01	Số + 件 + 衣服
+hsk2-01	Tính từ + 一点儿
+hsk2-02	A 离 B + 远 / 近
+hsk2-02	是……的 (nhấn mạnh việc đã xảy ra)
+hsk2-02	从 A 到 B
+hsk2-03	Lặp động từ: 尝尝、看看
+hsk2-03	再 + động từ
+hsk2-03	给 + người nhận + đồ vật
+hsk2-04	因为…，所以…
+hsk2-04	Động từ + 一下
+hsk2-04	别 + động từ + 了
+hsk2-05	准备 + động từ
+hsk2-05	可以 + động từ + 吗？
+hsk2-05	让 + người + động từ
+hsk2-06	在 + nơi + động từ
+hsk2-06	Động từ + 着
+hsk2-06	Động từ + 到 (kết quả)
+hsk2-07	已经…了
+hsk2-07	正在 + động từ；还在 + động từ
+hsk2-07	Động từ + 完
+hsk2-08	Động từ + 懂
+hsk2-08	觉得 + mệnh đề
+hsk2-08	Động từ + 错
+hsk2-09	Động từ + 得 + mức độ
+hsk2-09	…吧
+hsk2-09	可能 + động từ / cụm vị ngữ
+hsk2-10	A 比 B + tính từ
+hsk2-10	最 + tính từ / động từ tâm lý
+hsk2-10	虽然…，但是…
+hsk2-11	第 + số: số thứ tự
+hsk2-11	Động từ + 不 + động từ？ (câu hỏi chính phản)
+hsk2-12	也 + vị ngữ
+hsk2-12	Động từ / cụm vị ngữ + 的时候
+hsk2-13	Động từ + 来 / 去: hướng di chuyển
+hsk2-13	Động từ + số + 次: đếm số lần
+hsk3-01	往 + phương hướng + động từ
+hsk3-01	Địa điểm + 有 + người/vật
+hsk3-01	不是……吗？ (câu hỏi phản vấn)
+hsk3-02	又 + tính từ + 又 + tính từ
+hsk3-02	除了……以外，还……
+hsk3-02	对 + đối tượng + 很满意
+hsk3-03	把 + tân ngữ + động từ + 在/到 + nơi chốn
+hsk3-03	先……再……
+hsk3-03	快要……了
+hsk3-04	A 跟 B 一样 + tính từ
+hsk3-04	还是 trong câu hỏi lựa chọn
+hsk3-04	A 比 B + tính từ + 一点儿
+hsk3-05	Động từ + 了 + thời lượng / Động từ + thời lượng + 了
+hsk3-05	越来越 + tính từ
+hsk3-05	还是……吧 (lời khuyên)
+hsk3-06	只有……才……
+hsk3-06	关于 + chủ đề
+hsk3-06	Động từ + 得/不 + bổ ngữ kết quả
+hsk3-07	一边……一边……
+hsk3-07	A 没有 B + tính từ
+hsk3-07	一……就……
+hsk3-08	越……越……
+hsk3-08	对……感兴趣
+hsk3-08	Động từ + 过
+hsk3-09	得 (děi) + động từ: phải
+hsk3-09	……以前 / ……以后
+hsk3-09	把 + vật + động từ + kết quả/nơi chốn
+hsk3-10	如果……就……
+hsk3-10	终于 + động từ + 了
+hsk3-10	为了 + mục đích，……
+hsk3-11	比较 + tính từ: mức độ tương đối
+hsk3-11	多 + tính từ？: hỏi mức độ
+hsk3-12	Trạng thái + 地 + động từ
+hsk3-12	更 + tính từ: mức độ cao hơn
+hsk3-13	自己 + động từ: tự mình làm
+hsk3-13	应该 + động từ: lời khuyên, điều nên làm
+hsk3-14	用 + công cụ / ngôn ngữ + động từ
+hsk3-14	需要 + danh từ / động từ
+hsk3-15	有点儿 + tính từ: hơi, có chút
+hsk3-15	Số + 个半 + 小时: thời lượng rưỡi
+hsk3-16	跟 + người + 一起 + động từ
+hsk3-16	Vừa giữ tư thế: V₁着 + V₂
+hsk3-17	经常 + động từ: tần suất thường xuyên
+hsk3-17	一般 + vị ngữ: tình huống thông thường
+hsk3-18	多么 + tính từ + 啊！: cảm thán
+hsk3-18	Tính từ + 极了: cực kỳ
+hsk3-19	Thời điểm + 就 + động từ: sớm hơn dự kiến
+hsk3-19	Thời điểm + 才 + động từ: muộn hơn dự kiến
+hsk3-20	Hai số liền nhau + lượng từ: ước lượng
+hsk3-20	差 + số phút + giờ đích: giờ kém
+hsk3-21	花 + thời gian + làm việc gì
+hsk3-21	又 + động từ + 了: việc lặp lại đã xảy ra
+hsk3-22	一点儿也不 + tính từ: không chút nào
+hsk3-22	一 + lượng từ + danh từ + 也没 + động từ
+hsk3-23	一直 + vị ngữ: liên tục trong một khoảng
+hsk3-23	总是 + vị ngữ: luôn lặp lại
+hsk3-24	Động từ + 起来: bắt đầu hành động
+hsk3-24	一会儿……一会儿……: luân phiên
+hsk3-25	或者 nối lựa chọn trong câu kể
+hsk3-25	除了 A，其他……都……: loại trừ
+hsk3-26	Động từ + 好: hoàn tất sẵn sàng
+hsk3-26	几乎 + vị ngữ: gần như
+hsk4-01	不仅……而且……
+hsk4-01	对……来说
+hsk4-01	只要……，就……
+hsk4-02	按照 + quy định/tiêu chuẩn + hành động
+hsk4-02	……，否则……
+hsk4-02	不管……，都……
+hsk4-03	随着……，……
+hsk4-03	由于……，因此……
+hsk4-03	与……相比，……
+hsk4-04	打 + số + 折
+hsk4-04	无论……，都……
+hsk4-04	甚至
+hsk4-05	Động từ + thời lượng + 了
+hsk4-05	并不 + tính từ/động từ
+hsk4-05	是否 + cụm vị ngữ
+hsk4-06	把 + tân ngữ + động từ + kết quả
+hsk4-06	既……又……
+hsk4-06	Chủ thể chịu tác động + 被 + tác nhân + động từ + kết quả
+hsk4-07	来得及 / 来不及 + động từ
+hsk4-07	即使……，也……
+hsk4-07	要是……，就……
+hsk4-08	既然……，就……
+hsk4-08	先……，再……，最后……
+hsk4-08	尽管……，还是……
+hsk4-09	不是……，而是……
+hsk4-09	以为……，其实……
+hsk4-09	连……，都 / 也……
+hsk4-10	根据 + căn cứ + nhận định / hành động
+hsk4-10	难道……吗？
+hsk4-10	再 + tính từ / cụm vị ngữ， 也……
+hsk4-11	Động từ + số + 遍: trọn lượt từ đầu đến cuối
+hsk4-11	疑问词 + 都: mọi đối tượng trong phạm vi
+hsk4-12	Động từ + 给 + người nhận
+hsk4-12	另外: bổ sung việc hoặc đối tượng khác
+hsk4-13	Động từ cảm giác + 起来 + nhận xét
+hsk4-13	够 + tính từ + 的: đủ mức, khá là
+hsk4-14	Số tròn + 多 + lượng từ: hơn chừng ấy
+hsk4-14	Số lượng + 左右: khoảng trên dưới
+hsk4-15	Địa điểm + động từ + 着 + danh từ: cảnh hiện hữu
+hsk4-15	A 不如 B + tính từ: A không bằng B
+hsk4-16	将 + động từ: sự việc dự kiến trong tương lai
+hsk4-16	同时 nối hai việc cùng thời điểm
+hsk4-17	向 + người + động từ giao tiếp
+hsk4-17	千万 + 别 / 不要: nhất định đừng
+hsk4-18	例如 / 比如 + ví dụ cụ thể
+hsk4-18	俩 chỉ hai người, không thêm 个
+hsk4-19	Động từ + 下来 / 上去: hướng kép
+hsk4-19	Động từ + 掉: loại bỏ hoặc mất đi
+hsk4-20	Tính từ + 得很: nhấn mạnh mức độ cao
+hsk4-20	少 / 多 + động từ: làm ít hoặc nhiều hơn
+hsk4-21	想起来 / 记起来: nhớ ra
+hsk4-21	正好 + vị ngữ: vừa hay đúng dịp
+hsk4-22	Động từ + 成 + kết quả chuyển đổi
+hsk4-22	结果 mở một kết cục thực tế
+hsk4-23	百分之 + số + 的 + danh từ
+hsk4-23	Danh từ tập hợp + 之一: một trong số
+hsk4-24	挺 + tính từ + 的: khá, thật là
+hsk4-24	为 + đối tượng + 感到 + cảm xúc
+hsk4-25	通过 + phương thức + động từ
+hsk4-25	看 / 听 + 出来: nhận ra qua quan sát
+hsk4-26	差点儿 + động từ: suýt nữa
+hsk4-26	刚 so với 刚才: phó từ và từ thời gian
+hsk4-27	一方面……，另一方面……: hai mặt cùng tồn tại
+hsk4-27	而 nối hai vế đối chiếu
+hsk4-28	本来……，后来……: dự tính hay trạng thái ban đầu
+hsk4-28	从来 + 不 / 没: phủ định từ trước tới nay
+hsk4-29	A 是 B 的 + số + 倍: gấp bao nhiêu lần
+hsk4-29	A 比 B + tính từ + số lượng chênh lệch
+hsk4-30	最好 + động từ: lời khuyên lựa chọn tốt nhất
+hsk4-30	不是所有……都……: phủ định toàn thể
+hsk4-31	究竟 / 到底 + câu hỏi: hỏi cho rõ
+hsk4-31	Động từ + 下去: tiếp tục về sau
+hsk4-32	并没有 + động từ: bác bỏ một nhận định về quá khứ
+hsk4-32	Động từ + 了又 + động từ: lặp nhiều lần
+hsk4-33	以 + phương thức + 进行 / 表达: bằng cách
+hsk4-33	从 + căn cứ / góc nhìn + 来看: xét từ
+hsk4-34	给 + người + 留下 + 印象
+hsk4-34	一 + lượng từ + 一 + lượng từ + 地 + động từ
+hsk4-35	Tính từ + 得 + mệnh đề kết quả
+hsk4-35	可 + tính từ + 了: nhấn mạnh trong khẩu ngữ
+hsk4-36	一连 + số lượng: liên tiếp không ngắt
+hsk4-36	Động từ + 住: giữ vững kết quả
+hsk4-37	Động từ + 多了 / 少了: lượng làm quá mức hoặc thiếu
+hsk4-37	有的……，有的……: phân chia các phần trong một nhóm
+hsk4-38	Động từ + 干净: kết quả sạch sẽ
+hsk4-38	该 + động từ + 了: đến lúc phải làm
+hsk4-39	Động từ + 下来: ghi hoặc giữ lại kết quả
+hsk4-39	装得下 / 放不下: sức chứa, chỗ trống
+hsk4-40	去 / 来 + số + 趟: đếm chuyến đi
+hsk4-40	沿着 + tuyến đường + động từ
+hsk4-41	至少 / 最多 + số lượng: giới hạn dưới và trên
+hsk4-41	在 + khoảng thời gian + 内: giới hạn hoàn thành
+hsk4-42	顺便 + động từ: tiện làm thêm việc phụ
+hsk4-42	Từ nghi vấn lặp lại với 就: lựa chọn nào theo lựa chọn đó
+hsk4-43	每 + số lượng + 就 + mức tương ứng
+hsk4-43	一共 + số lượng: tổng cộng
+hsk4-44	再也不 / 再也没: không bao giờ còn, không còn lần nào
+hsk4-44	不是 A，就是 B: chỉ một trong hai khả năng
+hsk4-45	好久没 + động từ + 了: lâu rồi chưa làm lại
+hsk4-45	A 有 B 那么 / 这么 + tính từ: đạt mức so sánh
+hsk4-46	要不 + đề xuất: hay là thử cách khác
+hsk4-46	怎么 + động từ + 也 + phủ định: thử thế nào cũng không
+hsk4-47	在 + lĩnh vực + 方面: xét về một mặt
+hsk4-47	其中 + số lượng / một bộ phận: chọn từ tập đã nêu
+hsk4-48	往往: quy luật thường gặp, không phải dự định riêng lẻ
+hsk4-48	还算 + tính từ: đánh giá ở mức chấp nhận được
+hsk4-49	由 + người / tổ chức + phụ trách hành động
+hsk4-49	于是 nối tình huống với hành động tiếp theo
+hsk4-50	Động từ + 着 + động từ + 着，……: đang làm thì xảy ra việc khác
+hsk4-50	只 + số lượng / hành động + 就: ít mà đã đủ
+hsk4-51	Tính từ + 死了: cường điệu mức độ trong khẩu ngữ
+hsk4-51	Danh từ / hoạt động + 什么的: nêu ví dụ không hết
+hsk4-52	Động từ + 来 + động từ + 去: lặp đi lặp lại
+hsk4-52	一 + lượng từ + 比 + 一 + lượng từ + tính từ
+hsk5-01	不得不 + động từ
+hsk5-01	……，从而……
+hsk5-02	以 A 为 B
+hsk5-02	之所以……，是因为……
+hsk5-03	哪怕……，也……
+hsk5-03	一旦……，就……
+hsk5-04	除非……，否则……
+hsk5-04	与其……，不如……
+hsk5-05	难怪……，原来……
+hsk5-05	并非……，而是……
+hsk5-06	据……，……
+hsk5-06	尚未 + động từ
+hsk5-07	既……，也……
+hsk5-07	不在于……，而在于……
+hsk5-08	趁……，……
+hsk5-08	难得 + động từ
+hsk5-09	宁可……，也不……
+hsk5-09	何况……
+hsk5-10	固然……，但是……
+hsk5-10	毕竟
+hsk5-11	要么……，要么……
+hsk5-11	A、B以及C
+hsk5-12	动不动就……
+hsk5-12	偏偏
+hsk5-13	一来……，二来……
+hsk5-13	再说
+hsk5-14	渐渐 / 逐渐
+hsk5-14	竟然
+hsk5-15	显得
+hsk5-15	好在
+hsk5-16	把A称为B / A被称为B
+hsk5-16	说不定
+hsk5-17	凡是……都……
+hsk5-17	每当……（的时候），……
+hsk5-18	多亏……，不然……
+hsk5-18	尤其（是）
+hsk5-19	曾经 + V + 过
+hsk5-19	毫不 + vị ngữ
+hsk5-20	按理说
+hsk5-20	总算
+hsk5-21	由……组成
+hsk5-21	根本 + 不/没（有）
+hsk5-22	非……不可
+hsk5-22	不断 + động từ
+hsk5-23	万一
+hsk5-23	恐怕
+hsk5-24	恨不得
+hsk5-24	光……就……
+hsk5-25	简直
+hsk5-25	幸亏……才……
+hsk5-26	越是……越……
+hsk5-26	果然
+hsk5-27	只不过……（罢了）
+hsk5-27	就算……也……
+hsk5-28	怪不得
+hsk5-28	连忙
+hsk5-29	不见得 + vị ngữ
+hsk5-29	总之: khép lại lập luận
+hsk5-30	可见: suy ra từ bằng chứng
+hsk5-30	不愧是 + danh từ đánh giá
+hsk5-31	进而: nối bước phát triển tiếp theo
+hsk5-31	……，以便……
+hsk5-32	谈不上 + danh từ / cụm đánh giá
+hsk5-32	值得 + động từ / cụm động từ
+hsk5-33	便 + động từ: nối hành động nhanh gọn
+hsk5-33	说到 + chủ đề，……
+hsk5-34	就是说: diễn giải lại ý vừa nêu
+hsk5-34	不由得 + động từ
+hsk5-35	不足以 + động từ
+hsk5-35	难免 + tình huống không mong muốn
+hsk5-36	……，以至于……
+hsk5-36	尽管如此，……
+hsk5-37	有利于 + danh từ / cụm động từ
+hsk5-37	一再 + động từ: nhấn mạnh việc lặp lại
+hsk5-38	无论如何，……
+hsk5-38	何必 + cụm động từ / câu hỏi
+hsk5-39	出于 + động cơ / tình cảm，……
+hsk5-39	在 + sự hỗ trợ / điều kiện + 下，……
+hsk5-40	尽可能 + động từ / cụm tính từ
+hsk5-40	不妨 + động từ: gợi ý thử một cách
+hsk5-41	有的是 + danh từ: nhấn mạnh số lượng dồi dào
+hsk5-41	至于 + chủ đề được tách riêng，……
+hsk5-42	不知不觉 + mệnh đề: diễn biến không nhận ra
+hsk5-42	这么一来，……
+hsk5-43	A 占 B 的 + tỷ lệ
+hsk5-43	A 相当于 B: quy đổi mức tương đương
+hsk5-44	要不是……，就……: giả định trái với việc đã xảy ra
+hsk5-44	与……不同的是，……
+hsk5-45	一时 + vị ngữ phủ định: chưa làm được ngay lúc đó
+hsk5-45	Động từ + 过来: chuyển về trạng thái bình thường hoặc nhận ra
+hsk5-46	Động từ + 什么 + cùng động từ？: phản vấn để ngăn hành động
+hsk5-46	倒 + vị ngữ: nhận xét khác dự đoán hoặc nhượng bộ nhẹ
+hsk6-01	鉴于……，……
+hsk6-01	不至于
+hsk6-02	势必 + động từ
+hsk6-02	固然……，但……
+hsk6-03	……，以免……
+hsk6-03	一经……，即……
+hsk6-04	有待 + động từ
+hsk6-04	未必
+hsk6-05	所 + động từ; 勿 + động từ
+hsk6-05	……之……; 始于……
+hsk6-06	与其说……，不如说……
+hsk6-06	何尝不……
+hsk6-07	未免 + tính từ/cụm đánh giá
+hsk6-07	诚然……，然而……
+hsk6-08	就 + vấn đề + 进行……
+hsk6-08	恳请…… / 敬请……
+hsk6-09	任凭……，也……
+hsk6-09	非但不……，反而……
+hsk6-10	唯有……，方能……
+hsk6-10	并不意味着……

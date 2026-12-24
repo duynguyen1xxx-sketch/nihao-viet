@@ -1,0 +1,3 @@
+PASS: 300 mục chuẩn, 172 mục đã bù, 16 bài mới, mỗi bài 10–11 từ.
+PASS: không trùng hz/point, cấu trúc bài, ví dụ và chữ viết.
+PASS: bài cũ nguyên vẹn; ngoài data/hsk3.js không file data nào thay đổi.

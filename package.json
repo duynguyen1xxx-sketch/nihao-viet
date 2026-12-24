@@ -1,0 +1,23 @@
+{
+  "name": "nihao-viet",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NiHao Việt – Học tiếng Trung HSK",
+  "scripts": {
+    "build": "sh build-web.sh",
+    "app": "sh build-web.sh && npx cap sync android",
+    "apk": "sh build-apk.sh"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^8.7.1",
+    "hanzi-writer": "^3.7.2",
+    "hanzi-writer-data": "^2.0.1"
+  },
+  "dependencies": {
+    "@capacitor-community/speech-recognition": "^8.0.0",
+    "@capacitor-community/text-to-speech": "^8.0.2",
+    "@capacitor/android": "^8.7.1",
+    "@capacitor/core": "^8.7.1"
+  }
+}

@@ -1,0 +1,23 @@
+VIỆC: Soạn nội dung bài học cho app học tiếng Trung "NiHao Việt" (người học là người Việt). Claude đang làm khung app và HSK1, bạn làm phần sau song song.
+
+ĐỌC TRƯỚC: KE-HOACH.md (khuôn dữ liệu bắt buộc theo đúng mục "Khuôn dữ liệu bài học").
+
+ĐẦU RA: tạo 4 file JavaScript trong thư mục data/ (thư mục hiện tại là gốc dự án):
+1. data/hsk2.js  : id "hsk2", order 3, title "HSK 2 – Sơ cấp", color "#1890D8", 10 bài.
+2. data/hsk3.js  : id "hsk3", order 4, title "HSK 3 – Trung cấp", color "#7B4FD8", 10 bài.
+3. data/hsk4.js  : id "hsk4", order 5, title "HSK 4 – Trung cao cấp", color "#D8781E", 8 bài.
+4. data/nangcao.js : id "nangcao", order 6, title "Nâng cao – Thành ngữ & Công việc", color "#181860", 8 bài (4 bài thành ngữ 成语 thông dụng có câu chuyện gốc ngắn trong "goal"/"explain", 4 bài tiếng Trung thương mại: phỏng vấn, họp, đàm phán giá, email).
+
+CHỦ ĐỀ: theo đề cương HSK chuẩn, từ vựng đúng cấp, chủ đề đời sống người Việt hay gặp (mua sắm, du lịch, công việc, nhà máy, nông nghiệp, Taobao, thuê nhà, đi khám...). Không lặp từ của HSK1 (你好, 谢谢, 是, 我, 你, 他, 一..十, 中国, 学生, 老师, 吃, 喝...).
+
+YÊU CẦU CHẤT LƯỢNG:
+- Chữ giản thể. Pinyin có dấu thanh (nǐ hǎo), không dùng số. Biến điệu 不/一 ghi theo cách đọc chuẩn trong từ điển (bù / yī ghi gốc là được).
+- hv = âm Hán Việt đúng (vd 学习 = học tập). Thành ngữ ghi hv đầy đủ.
+- vi: nghĩa tiếng Việt tự nhiên, ngắn.
+- Mỗi bài 8–12 từ, mỗi từ có câu ví dụ ex. 2–3 điểm ngữ pháp, mỗi điểm 2 ví dụ. 1 hội thoại 4–8 câu. write: 4–6 chữ đơn lấy từ vocab bài đó.
+- File phải là JavaScript hợp lệ, đúng mẫu: (window.ZH = window.ZH || { levels: [] }).levels.push({...});
+- video: null cho mọi bài.
+
+TỰ KIỂM: chạy `node -e "global.window={};require('./data/hsk2.js');require('./data/hsk3.js');require('./data/hsk4.js');require('./data/nangcao.js');for(const l of window.ZH.levels)console.log(l.id,l.lessons.length,l.lessons.reduce((s,x)=>s+x.vocab.length,0))"` từ thư mục hiện tại (nếu có node). Rà lại pinyin và hv từng từ một lượt.
+KHÔNG sửa file nào ngoài 4 file trên.
+XONG THÌ: in số bài, số từ mỗi cấp, và 3 chỗ bạn còn chưa chắc chắn.

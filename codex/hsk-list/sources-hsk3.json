@@ -1,0 +1,12 @@
+{
+  "standard": "https://raw.githubusercontent.com/trevorld/Hanzi_Stats/master/data/HSK-2012-words.txt",
+  "hanviet": [
+    "https://hvdic.thivien.net/whv/胖",
+    "https://hvdic.thivien.net/whv/愛好",
+    "https://hvdic.thivien.net/whv/隻",
+    "https://hvdic.thivien.net/whv/啤",
+    "https://hvdic.thivien.net/whv/臉",
+    "https://hvdic.thivien.net/whv/鍛",
+    "https://hvdic.thivien.net/whv/比較"
+  ]
+}

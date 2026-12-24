@@ -1,0 +1,13 @@
+VIỆC: Soát lỗi nội dung học tiếng Trung (vai trò: giáo viên tiếng Trung bản ngữ, rất kỹ).
+ĐẦU VÀO: data/chude3.js, data/chude4.js, data/chude5.js, data/chude6.js (bài chude-21 đến chude-60, mỗi bài 15 từ + 6 câu hội thoại).
+Mỗi từ có dạng 'chữ Hán|pinyin|âm Hán Việt|nghĩa tiếng Việt|câu ví dụ|pinyin câu ví dụ|dịch câu ví dụ'. Hội thoại: 'người nói|câu|pinyin|dịch'.
+TÌM LỖI THẬT (không góp ý văn phong vụn vặt):
+1. Câu tiếng Trung sai ngữ pháp hoặc người bản ngữ không nói như vậy.
+2. Pinyin sai thanh điệu/sai âm (kể cả biến điệu 一, 不 đã ghi), sai đa âm tự.
+3. Âm Hán Việt sai.
+4. Nghĩa tiếng Việt hoặc bản dịch sai/lệch nghĩa.
+5. Từ ghi sai cấp độ quá hiếm, hoặc thông tin sai sự thật.
+ĐẦU RA: CHỈ tạo file codex/review-chude.md, KHÔNG sửa file nào khác. Mỗi lỗi một dòng:
+`chude-XX | chuỗi gốc bị sai (trích đúng y nguyên) | sửa thành | lý do ngắn`
+Cuối file ghi tổng số lỗi theo loại. Nếu không chắc chắn thì ghi vào mục riêng "Nghi ngờ".
+XONG THÌ: in số lỗi tìm được.

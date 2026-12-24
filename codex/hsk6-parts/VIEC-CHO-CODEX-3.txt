@@ -1,0 +1,4 @@
+HSK6 đợt 3 (N = 3). Làm y như đợt 1–2, theo codex/brief-hsk6-phan.txt:
+- Danh sách: codex/hsk6-parts/dot3-codex.tsv. Ghi ra codex/hsk6-parts/codex-3.json. Chạy node codex/hsk6-parts/gop.js codex-3.json tới khi KHONG LOI (chỉ ghi file codex-3.json).
+- KHÔNG dùng các điểm ngữ pháp sau (Claude dùng đợt này): 别说 不止 何在 所谓 以往 照常 屡屡 逐步 愈…愈 毋宁 换言之 从未 不得已 着实 实属 当即 顿时 及早 想必 大致 何曾 莫若 也罢 不成 能否 彼此 再三 频频 终究 殊不知 向来 起码 至多 纵使.
+- Rút kinh nghiệm: Hán Việt là âm Hán Việt thật; ghi biến điệu 不/一 (kể cả 一流 → yìliú); kết hợp từ tự nhiên; câu Việt tự nhiên; giải thích ngữ pháp tránh quy tắc tuyệt đối ("luôn", "bắt buộc") nếu không chắc.

@@ -1,0 +1,5 @@
+HSK6 đợt 5 (N = 5). Làm y như đợt 1–4, theo codex/brief-hsk6-phan.txt:
+- Danh sách: codex/hsk6-parts/dot5-codex.tsv. Ghi ra codex/hsk6-parts/codex-5.json. Chạy node codex/hsk6-parts/gop.js codex-5.json tới khi KHONG LOI (chỉ ghi file codex-5.json).
+- KHÔNG dùng các điểm ngữ pháp sau (Claude dùng đợt này): 明明 统统 早晚 一面……一面 向来 照旧 直至 接连 日渐 愈发 非得 断然 好歹 显而易见 犯不着 少不了 岂止 一个劲儿 迫使 无不 不无 暂且 切勿 大可不必 没准儿 必将 濒临 好似 称得上 要不然 这般 到头来 反正 简而言之.
+- Mỗi điểm ngữ pháp phải chưa có trong data/hsk*.js (gop.js báo TRUNG NP / GAN TRUNG NP thì đổi điểm khác).
+- Rút kinh nghiệm từ các đợt trước: Hán Việt là âm Hán Việt thật (丧 nghĩa mất đọc táng); ghi biến điệu 不/一 (bú trước thanh 4, yì/yí theo thanh sau; 一 giữ yī trong số đếm, thứ tự, 统一, 唯一, 万一); kết hợp từ phải tự nhiên (đừng ép từ vào câu); câu Việt dịch đúng sắc thái; giải thích ngữ pháp tránh quy tắc tuyệt đối; thoại không chèn tên Latin vào câu tiếng Trung.

@@ -1,0 +1,4 @@
+HSK6 đợt 2 (N = 2). Làm y như đợt 1, theo codex/brief-hsk6-phan.txt:
+- Danh sách: codex/hsk6-parts/dot2-codex.tsv. Ghi ra codex/hsk6-parts/codex-2.json. Chạy node codex/hsk6-parts/gop.js codex-2.json tới khi KHONG LOI (chỉ ghi file codex-2.json).
+- KHÔNG dùng các điểm ngữ pháp sau (Claude dùng đợt này): 况且 再者 继而 致使 假使 但凡 借以 据悉 可谓 堪称 丝毫 不得而知 理应 虽说 宁愿 亦 皆 宛如 何不 就此 甚至于 不免 未曾 与否 时不时 何至于 可想而知 一贯 不单 动辄 以…为由 便于 莫过于 不亚于.
+- Rút kinh nghiệm đợt 1: Hán Việt phải là âm Hán Việt thật, không phải nghĩa; 不/一 ghi biến điệu (bú trước thanh 4, yí trước thanh 4); kết hợp từ phải tự nhiên (vd 发音改善, không 发音提高); câu dịch tiếng Việt tự nhiên, không dịch từng chữ.

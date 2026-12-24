@@ -1,0 +1,13 @@
+Tôi sẽ đọc file JSON giáo trình và soát từng bài: nghĩa tiếng Việt, pinyin/biến điệu, âm Hán Việt, câu ví dụ, hội thoại và giải thích ngữ pháp.
+
+File có 9 bài. Tôi đang đối chiếu âm Hán Việt, biến điệu và các chỗ ngữ pháp còn nghi ngờ với cách dự án đang dùng.
+
+4 | Không nghỉ ngơi bằng với phí phạm sức khỏe. | Không nghỉ ngơi chẳng khác nào phí phạm sức khỏe. | "bằng với" không đi được với động từ trần
+4 | có tiền là bằng hạnh phúc | có tiền thì bằng hạnh phúc | "là bằng" không phải cách nói tiếng Việt của 等于
+4 | 不需要做多伟大的事 | 不需要做什么伟大的事 | muốn nói "việc gì vĩ đại" thì dùng 什么; pinyin đổi duō thành shénme
+5 | "hv": "võ thuật" | "hv": "vũ thuật" | âm Hán Việt của 武 là vũ; cột vi giữ "võ thuật"
+6 | Thành công thường quyết định bởi chi tiết. | Thành công thường phụ thuộc vào chi tiết. | 取决于 nghĩa là phụ thuộc vào; câu Việt thiếu "được" nên sai
+9 | "hv": "tranh" | "hv": "tránh" | âm Hán Việt của 挣 là tránh
+9 | 那样童话 | 那样的童话 | 那样 bổ nghĩa cho danh từ phải có 的; pinyin thêm de
+9 | 我还得去打工挣钱，我们各自回家吧。 | 我还得去打工挣钱，我们各自走吧。 | đang phải đi làm thêm thì không về nhà; pinyin zǒu, tiếng Việt: mình ai đi đường nấy nhé
+9 | mấy trường đại học mời ông ấy đều từ chối, chỉ đến trường mình | mấy trường đại học mời ông ấy, ông đều từ chối, chỉ đến trường mình | 他都推辞了，只来了我们学校: ông ấy từ chối, rồi chỉ đến trường mình

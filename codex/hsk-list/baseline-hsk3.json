@@ -1,0 +1,46 @@
+{
+  "oldLessons": {
+    "hsk1": {
+      "count": 14,
+      "sha256": "436fa938caafba371f10dd9117786863db29db2d9e6d540de875b0f0529dd1ac"
+    },
+    "hsk2": {
+      "count": 13,
+      "sha256": "24436a6e600e2e4cc8b1a22c114f4959a56dd4102452dd16066dbca6cc3eccd6"
+    },
+    "hsk3": {
+      "count": 10,
+      "sha256": "1c63ef4eb6564d5753269bb0c17d2fa5267df1970844088b69ef0782e2b7ee6e"
+    },
+    "hsk4": {
+      "count": 10,
+      "sha256": "c6bfce8c41846b3d0715972b2b098b43dfe367a25ba7e2370e778ab5e7e5d847"
+    },
+    "hsk5": {
+      "count": 10,
+      "sha256": "b7a02d0db58281743479251ae04868cf87bd5c9331f9c955a57018f916ac90ab"
+    },
+    "hsk6": {
+      "count": 10,
+      "sha256": "206583e46912b8f76824959beb4f6d67505418c2df2ce2633b0f36b09109f4af"
+    }
+  },
+  "unchangedFiles": {
+    "chude1.js": "1e27f15c36b85459c2be38755307e87cd392e1830c110850ef30eb1685c42394",
+    "chude2.js": "8b6cb213b8f86958df18e0586bc219a0dfa2ca99a3b0a477082f7dacaec0ba5a",
+    "chude3.js": "c90689b951032bb5fb33a42c122124d1104fe7b5cc803bf5689590359c9f88c3",
+    "chude4.js": "f6ad83b9c78f062d1bd57acfba2fa1581845f852e3cd9f15f9f03947a8b29459",
+    "chude5.js": "88551e95f11daf18e79fbc5117930db6304ade36b3ab7b0de87277f94382f18c",
+    "chude6.js": "88fb4724975f40f03fe43e21060eba30dfe151f2e5fb30ef68e12f7134a3f3bc",
+    "giaotiep.js": "89eeee63e0acf6a96c450ca2fa91c87fd7e42cc1ee1f8e1c16815bea25c0d30d",
+    "hsk1.js": "438aa39d16451c49d28e86e1cfc102242f3647bd67fe6de10384ca7c9de9a860",
+    "hsk2.js": "54ff0c7d4c1db2111a03c85fa2ee13e5b062a374ecb10fb39e387d6453eacf0e",
+    "hsk4.js": "23ba6c827f545bd5187633d24ba396dda7ddea65a61b1f2a7d43c41bc3ac9d1f",
+    "hsk5.js": "292d10cac4c6a6dc5d7dc17485a3bae0910e2c22465c14d87b3442ca121cec09",
+    "hsk6.js": "6c6f19485940f1462a5cedfa5425a4292d2549395012f43ac37f3d49bc679b61",
+    "nangcao.js": "4079edd4ae60a45cd8ad02669e11b127db6715d3e6009100085ba6edd76db5b3",
+    "net.js": "6a78a9e4f924098c6b92e51f161711f576d39155f2172863fb22ba1d0554e7e1",
+    "phatam.js": "1e4dd2a0e68e984fca3f09588b6caceef900f41c753e87c47958219e60c9fa9d",
+    "thucte.js": "b4634806e607049129fc8d5989d9c5a748ac1f42010491daf8b48b509e564cb2"
+  }
+}

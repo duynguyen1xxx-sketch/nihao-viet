@@ -1,0 +1,12 @@
+VIỆC: Soạn khóa "Tiếng Trung thực tế" cho người Việt đi làm, buôn bán, du lịch. Tạo đúng 1 file data/thucte.js: id "thucte", order 2.7, title "Tiếng Trung thực tế – Đi làm & buôn bán", color "#B8860B", desc ngắn, 10 bài, trình độ sơ cấp (sau HSK1): 1) làm công nhân nhà máy: ca kíp, tăng ca, lương; 2) an toàn lao động, báo hỏng máy; 3) nhập hàng Taobao/1688: hỏi hàng, mẫu, số lượng; 4) mặc cả và chốt đơn với xưởng; 5) vận chuyển, gửi hàng, theo dõi đơn; 6) thanh toán WeChat Pay/Alipay, đổi tiền, ngân hàng; 7) khách sạn: đặt phòng, nhận/trả phòng, sự cố; 8) đi khám ở bệnh viện, mua thuốc; 9) thuê nhà, điện nước, chủ nhà; 10) đi lại: tàu cao tốc, taxi Didi, hỏi đường, cửa khẩu Lào Cai–Hà Khẩu. Hội thoại sát đời thật, nhân vật người Việt.
+
+YÊU CẦU CHUNG (giống lần trước, nhưng đầy đặn hơn):
+- Đọc KE-HOACH.md, theo đúng mục "Khuôn dữ liệu bài học". Mở data/hsk4.js để xem mẫu bạn đã làm.
+- Mỗi bài 10–12 từ (lần trước bạn chỉ làm 8, lần này phải đủ 10–12), mỗi từ có câu ví dụ ex. 2–3 điểm ngữ pháp, mỗi điểm 2 ví dụ. Hội thoại 6–8 câu. write: 4–6 chữ đơn có trong vocab.
+- Chữ giản thể. Pinyin có dấu thanh, các âm tiết trong một từ viết liền (zhāopìn, không viết zhāo pìn), dùng dấu nháy khi cần (fǎn'ér). Thành ngữ 4 chữ cũng viết liền.
+- hv = âm Hán Việt đúng. vi tự nhiên, ngắn.
+- Không lặp từ đã có trong các file data/*.js khác (kiểm bằng node trước khi xong).
+- video: null. File JS hợp lệ theo mẫu (window.ZH = window.ZH || { levels: [] }).levels.push({...});
+- KHÔNG sửa file nào khác.
+TỰ KIỂM: node -e "global.window={};const fs=require('fs');for(const f of fs.readdirSync('data'))require('./data/'+f);const seen={};for(const l of window.ZH.levels)for(const s of l.lessons)for(const v of s.vocab||[]){if(seen[v.hz])console.log('TRUNG',v.hz,seen[v.hz],s.id);seen[v.hz]=s.id}"
+XONG THÌ: in số bài, số từ, và 3 chỗ còn chưa chắc.
