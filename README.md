@@ -1,14 +1,36 @@
 # NiHao Việt 你好
 
+**Learn Chinese from zero to HSK 6, made for Vietnamese speakers.** · *App học tiếng Trung cho người Việt.*
+
+👉 **Try it / Dùng thử: https://nihao-viet.nguyenquang9989.workers.dev**
+
+[English](#english) · [Tiếng Việt](#tiếng-việt)
+
+![NiHao Việt](resources/anh/trang-chu.png)
+
+## English
+
+**NiHao Việt** is a Chinese-learning app for Vietnamese speakers, from zero to HSK 6. It has 539 lessons, 5,686 unique words with recorded audio, 106 lesson videos (all of HSK 1–4), stroke-order writing practice, speaking practice, quizzes, flashcard review and a dictionary of over 122,000 entries. Vocabulary includes Sino-Vietnamese readings, which help Vietnamese learners remember characters.
+
+It is a static PWA in plain JavaScript, with an Android build through Capacitor. Progress stays on the learner's device and no account is needed.
+
+Built with AI assistants: Claude (app, tools, lessons), Codex (lessons and cross-review) and Grok (four HSK 1 videos and part of the HSK 5 review).
+
+**Run it locally** (static site, no build step):
+
+```sh
+git clone https://github.com/duynguyen1xxx-sketch/nihao-viet.git
+cd nihao-viet
+python -m http.server 5173
+```
+
+Then open http://localhost:5173. The repo includes the videos, so the download is about 500 MB.
+
+## Tiếng Việt
+
 **App học tiếng Trung cho người Việt, từ số 0 đến HSK 6.** Chạy trên trình duyệt, cài được lên điện thoại, không cần tài khoản.
 
-👉 **Dùng thử: https://nihao-viet.nguyenquang9989.workers.dev**
-
-*[English summary below](#english)*
-
-![Trang chủ](resources/anh/trang-chu.png)
-
-## Có gì trong app
+### Có gì trong app
 
 | Nội dung | Số lượng |
 |---|---|
@@ -46,7 +68,7 @@
 |---|---|
 | ![Bài học](resources/anh/bai-hoc.png) | ![Của tôi](resources/anh/cua-toi.png) |
 
-## Chạy trên máy
+### Chạy trên máy
 
 App là web tĩnh, không cần build:
 
@@ -68,7 +90,7 @@ npx wrangler deploy
 
 **Bản Android (Capacitor):** cần JDK 21 và Android SDK. `build-apk.sh` đang ghi đường dẫn JDK của máy tác giả, sửa `JAVA_HOME` cho đúng máy bạn rồi chạy `npm run apk`.
 
-## Cấu trúc
+### Cấu trúc
 
 | Thư mục | Nội dung |
 |---|---|
@@ -79,7 +101,7 @@ npx wrangler deploy
 | `tools/` | Công cụ dựng video, thu âm, làm từ điển |
 | `codex/` | Tài liệu soạn bài và công cụ kiểm tra lỗi nội dung |
 
-## Làm bằng cách nào
+### Làm bằng cách nào
 
 Dự án được làm cùng các trợ lý AI, theo ý tưởng và chỉ đạo của tác giả:
 
@@ -91,17 +113,7 @@ Dự án được làm cùng các trợ lý AI, theo ý tưởng và chỉ đạ
 
 Nội dung do AI soạn và soát chéo, vẫn có thể còn sai sót. Thấy lỗi, mời bạn báo ở mục [Issues](https://github.com/duynguyen1xxx-sketch/nihao-viet/issues).
 
-## Nguồn dữ liệu
+### Nguồn dữ liệu
 
 - Từ điển và bảng chữ phồn thể: [CC-CEDICT](https://cc-cedict.org) do MDBG duy trì, giấy phép [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Đã chuyển đổi định dạng.
 - Thứ tự nét chữ: [Hanzi Writer](https://hanziwriter.org) và hanzi-writer-data.
-
-## English
-
-**NiHao Việt** is a Chinese-learning app for Vietnamese speakers, from zero to HSK 6. It has 539 lessons, 5,686 unique words with recorded audio, 106 lesson videos (all of HSK 1–4), stroke-order writing practice, speaking practice, quizzes, flashcard review and a dictionary of over 122,000 entries. Vocabulary includes Sino-Vietnamese readings, which help Vietnamese learners remember characters.
-
-It is a static PWA in plain JavaScript, with an Android build through Capacitor. Progress stays on the learner's device and no account is needed.
-
-**Try it:** https://nihao-viet.nguyenquang9989.workers.dev
-
-Built with AI assistants: Claude (app, tools, lessons), Codex (lessons and cross-review) and Grok (four HSK 1 videos and part of the HSK 5 review).
