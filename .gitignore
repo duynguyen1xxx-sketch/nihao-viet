@@ -5,9 +5,8 @@ android/.gradle/
 *.keystore
 *.jks
 ban-build/
-# video nặng: đã có trên trang web, dựng lại bằng tools/video-cap.sh + tools/gan-video.js
-assets/video/
-video/
+# bản nháp và file tạm khi dựng video (video dùng trong app nằm ở assets/video)
+/video/
 # riêng của máy
 .wrangler/
 .claude/settings.local.json
